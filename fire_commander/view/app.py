@@ -1,0 +1,140 @@
+"""Cửa sổ pygame: bên trái là bản đồ, bên phải là nút bấm và lời giải thích."""
+
+import pygame
+
+from ..controller.rules import outcome, rescued, score
+from ..controller.session import Session
+
+CELL = 48
+PANEL = 340
+TEXT = (235, 235, 235)
+
+
+class App:
+    def __init__(self, session: Session) -> None:
+        pygame.init()
+        pygame.display.set_caption("Fire Commander")
+        self.session = session
+        self.map_width = session.level.width * CELL
+        height = max(session.level.height * CELL, 600)
+        self.screen = pygame.display.set_mode((self.map_width + PANEL, height))
+        self.font = pygame.font.SysFont("segoeui,arial,dejavusans", 17)
+        self.bold = pygame.font.SysFont("segoeui,arial,dejavusans", 20, bold=True)
+        self.alive = True
+        x = self.map_width + 15
+        self.buttons = {
+            name: pygame.Rect(x, 15 + i * 40, PANEL - 30, 34)
+            for i, name in enumerate(["run", "step", "reset", "clear", "agent", "speed"])
+        }
+
+    def press(self, name: str) -> None:
+        session = self.session
+        actions = {
+            "run": session.toggle_run,
+            "step": session.step_once,
+            "reset": session.reset,
+            "clear": session.clear_fire,
+            "agent": session.next_agent,
+            "speed": session.next_speed,
+        }
+        actions[name]()
+
+    def click(self, pos: tuple[int, int]) -> None:
+        for name, rect in self.buttons.items():
+            if rect.collidepoint(pos):
+                self.press(name)
+                return
+        if pos[0] < self.map_width:
+            self.session.toggle_fire((pos[1] // CELL, pos[0] // CELL))
+
+    def run(self) -> None:
+        clock = pygame.time.Clock()
+        keys = {pygame.K_SPACE: "run", pygame.K_RIGHT: "step", pygame.K_r: "reset"}
+        waited = 0
+        while self.alive:
+            for event in pygame.event.get():
+                if event.type == pygame.QUIT:
+                    self.alive = False
+                elif event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
+                    self.click(event.pos)
+                elif event.type == pygame.KEYDOWN and event.key in keys:
+                    self.press(keys[event.key])
+            waited += clock.tick(30)
+            if waited >= 1000 / self.session.speed:
+                waited = 0
+                self.session.tick()
+            self.draw()
+            pygame.display.flip()
+        pygame.quit()
+
+    def draw(self) -> None:
+        self.screen.fill((30, 30, 36))
+        s = self.session.state
+        for r in range(s.height):
+            for c in range(s.width):
+                self._draw_cell(s, (r, c))
+        self._draw_panel(s)
+
+    def _draw_cell(self, s, cell) -> None:
+        rect = pygame.Rect(cell[1] * CELL, cell[0] * CELL, CELL, CELL)
+        color = (185, 185, 180)
+        if cell in s.walls:
+            color = (65, 65, 75)
+        elif cell in s.houses:
+            color = (185, 140, 90)
+        pygame.draw.rect(self.screen, color, rect)
+        pygame.draw.rect(self.screen, (50, 50, 55), rect, 1)
+        if cell in s.fire:
+            pygame.draw.circle(self.screen, (230, 75, 20), rect.center, CELL // 2 - 4)
+            pygame.draw.circle(self.screen, (255, 195, 30), rect.center, CELL // 5)
+        if cell in s.victims:
+            self._token(rect, (250, 220, 40), "V", (0, 0, 0))
+        if cell == s.firefighter:
+            self._token(rect, (30, 80, 210), "L", TEXT)
+
+    def _token(self, rect, color, letter, letter_color) -> None:
+        pygame.draw.circle(self.screen, color, rect.center, CELL // 3)
+        image = self.bold.render(letter, True, letter_color)
+        self.screen.blit(image, image.get_rect(center=rect.center))
+
+    def _draw_panel(self, s) -> None:
+        session = self.session
+        labels = {
+            "run": "Tạm dừng (Space)" if session.running else "Chạy (Space)",
+            "step": "Từng bước (→)",
+            "reset": "Làm lại (R)",
+            "clear": "Xóa hết lửa",
+            "agent": f"Phe lính: {session.agent.name}  (bấm để đổi)",
+            "speed": f"Tốc độ: {session.speed} lượt/giây",
+        }
+        for name, rect in self.buttons.items():
+            pygame.draw.rect(self.screen, (65, 75, 100), rect, border_radius=6)
+            image = self.font.render(labels[name], True, TEXT)
+            self.screen.blit(image, image.get_rect(center=rect.center))
+
+        status = {"win": "THẮNG: đã cứu hết!", "lose": "THUA: hết lượt.", "playing": ""}
+        y = 265
+        y = self._write("Phe lửa: đứng yên (chưa lan)", y)
+        y = self._write(f"Lượt {s.turn}/{s.max_turns}", y)
+        y = self._write(f"Đã cứu {rescued(s)}/{s.total_victims}   Điểm {score(s)}", y)
+        y = self._write(status[outcome(s)], y, self.bold, (255, 210, 80))
+        y = self._write("Cách nghĩ", y + 6, self.bold)
+        y = self._write(session.agent.idea, y)
+        y = self._write("Lượt vừa rồi", y + 6, self.bold)
+        y = self._write(session.reason, y)
+        self._write("Bấm vào ô trên bản đồ để đặt/xóa lửa (trước lượt đầu).", y + 10)
+
+    def _write(self, text, y, font=None, color=TEXT) -> int:
+        """Viết chữ có xuống dòng, trả về y tiếp theo."""
+        font = font or self.font
+        line = ""
+        for word in [*text.split(), None]:
+            trial = f"{line} {word}".strip() if word else line
+            if word and font.size(trial)[0] <= PANEL - 30:
+                line = trial
+                continue
+            if line:
+                self.screen.blit(font.render(line, True, color), (self.map_width + 15, y))
+                y += font.get_linesize()
+            line = word or ""
+        return y
