@@ -47,22 +47,29 @@ classDiagram
         +level: State
         +state: State
         +agent
+        +fire
         +reason: str
         +running: bool
         +seed: int
+        +wind_name: str
         +toggle_fire(cell)
         +clear_fire()
         +next_agent()
+        +next_fire()
+        +next_wind()
+        +next_seed()
         +next_speed()
         +toggle_run()
         +step()
         +step_once()
         +tick()
+        +play()
         +reset()
     }
     class rules {
         <<module>>
         +target(cell, action)
+        +neighbors(cell)
         +is_floor(state, cell)
         +legal_actions(state)
         +result(state, action)
@@ -89,6 +96,21 @@ classDiagram
         +random()
         +choice(items)
     }
+    class StaticFire {
+        +name
+        +idea
+        +step(state, rng, wind)
+    }
+    class SteadyFire {
+        +name
+        +idea
+        +step(state, rng, wind)
+    }
+    class RandomFire {
+        +name
+        +idea
+        +step(state, rng, wind)
+    }
     class Problem {
         +initial_state: State
         +goal_test
@@ -106,6 +128,12 @@ classDiagram
 
     Session --> ReflexAgent : dùng
     Session --> RandomAgent : dùng
+    Session --> StaticFire : dùng
+    Session --> SteadyFire : dùng
+    Session --> RandomFire : dùng
+    SteadyFire ..> rules
+    RandomFire ..> rules
+    RandomFire --> Rng
     Session ..> rules
     Session o-- State
     maps ..> State : tạo
@@ -145,7 +173,6 @@ classDiagram
 
 | Ngày | Thêm |
 |---|---|
-| 2 | Mô hình lửa lan, ghi metrics |
 | 3 | BFS, DFS, UCS, Greedy, A*, heuristic |
 | 4 | Hill-climbing, Local beam, Simulated annealing |
 | 5 | Minimax, Alpha-Beta, Expectimax |

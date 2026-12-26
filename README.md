@@ -22,11 +22,28 @@ pytest                          # chạy test
 | Làm lại | R | Về đầu ván, giữ lửa đã đặt |
 | Xóa hết lửa | | Xóa lửa trên bản đồ |
 | Phe lính | | Đổi thuật toán của lính |
+| Phe lửa | | Đứng yên, lan đều, lan ngẫu nhiên |
+| Gió | | Không gió, lên, xuống, trái, phải |
+| Seed | | Đổi may rủi; cùng seed thì ván chạy lại y hệt |
 | Tốc độ | | 2, 5 hoặc 12 lượt mỗi giây |
 
 ## Luật tóm tắt
-Mỗi lượt lính đi 1 ô, phun 1 ô kề bên, hoặc chờ. Bước vào ô nạn nhân là cứu được.
-Cứu hết thì thắng, quá 100 lượt thì thua. Đầy đủ: [docs/LUAT_CHOI.md](docs/LUAT_CHOI.md).
+Mỗi lượt lính đi 1 ô, phun 1 ô kề bên, hoặc chờ; rồi lửa lan sang nhà gỗ kề bên.
+Bước vào ô nạn nhân là cứu được. Cứu hết thì thắng. Thua khi lửa bắt tới nạn nhân
+hoặc tới lính, hoặc quá 100 lượt. Đầy đủ: [docs/LUAT_CHOI.md](docs/LUAT_CHOI.md).
+
+## Thí nghiệm
+
+```bash
+python run_experiments.py 100
+```
+
+Chạy mọi tổ hợp phe lính × phe lửa trên 100 seed, không mở cửa sổ, ghi `results/day2.csv`.
+
+| Phe lính | Đứng yên | Lan đều | Lan ngẫu nhiên |
+|---|---|---|---|
+| Reflex | 100% | 80% | 64% |
+| Ngẫu nhiên | 0% | 0% | 0% |
 
 ## Kiến trúc: Model, Controller, View
 
@@ -44,6 +61,7 @@ fire_commander/
 │   └── state.py       # State, Cell
 ├── controller/
 │   ├── rules.py       # luật, thắng thua, điểm
+│   ├── fire.py        # phe lửa: đứng yên, lan đều, lan ngẫu nhiên, gió
 │   ├── session.py     # vận hành một ván
 │   ├── agents.py      # Reflex, Ngẫu nhiên
 │   ├── search.py      # Problem, Node
@@ -54,13 +72,14 @@ fire_commander/
 ```
 
 Sơ đồ: [hệ thống](docs/SO_DO_HE_THONG.md) · [class diagram](CLASS_DIAGRAM.md)
+Ghi chú từng ngày: [ngày 1](docs/NGAY_1.md) · [ngày 2](docs/NGAY_2.md)
 
 ## Các nhóm thuật toán và lộ trình
 
 | Ngày | Nội dung | Học được gì | Trạng thái |
 |---|---|---|---|
 | 1 (25/12) | Khung, đặt lửa, Reflex, Ngẫu nhiên | Agent phản xạ | Xong |
-| 2 (26/12) | Lửa lan, chạy không giao diện, ghi CSV | Môi trường động, seed | Chưa |
+| 2 (26/12) | Lửa lan, gió, chạy không giao diện, ghi CSV | Môi trường động, seed | Xong |
 | 3 (27/12) | BFS, DFS, UCS, Greedy, A* | Tìm kiếm mù và có thông tin | Chưa |
 | 4 (28/12) | Hill-climbing, Local beam, Simulated annealing | Tìm kiếm cục bộ | Chưa |
 | 5 (29/12) | Minimax, Alpha-Beta, Expectimax | Đối kháng | Chưa |

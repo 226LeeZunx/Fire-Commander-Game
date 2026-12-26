@@ -12,7 +12,8 @@ flowchart TB
     end
     subgraph C["Controller"]
         SES["session.py: vận hành ván"]
-        AG["agents.py: chọn hành động"]
+        AG["agents.py: phe lính chọn hành động"]
+        FI["fire.py: phe lửa lan"]
         RU["rules.py: luật và điểm"]
         MP["maps.py: đọc bản đồ"]
     end
@@ -27,8 +28,10 @@ flowchart TB
     APP --> RU
     APP --> ST
     SES --> AG
+    SES --> FI
     SES --> RU
     AG --> RU
+    FI --> RU
     RU --> ST
     RU --> AC
     MP --> F
@@ -36,6 +39,15 @@ flowchart TB
 ```
 
 `search.py` (Problem, Node) thuộc controller, chưa được nối vào ván chơi cho tới ngày 3.
+
+`run_experiments.py` gọi thẳng Session, không qua View, nên chạy được hàng trăm ván
+mà không cần mở cửa sổ:
+
+```mermaid
+flowchart LR
+    RE["run_experiments.py"] --> SE["Session.play()"]
+    SE --> CSV[("results/day2.csv")]
+```
 
 ## 2. Một lượt chạy
 
@@ -45,6 +57,7 @@ sequenceDiagram
     participant S as Session
     participant A as Agent
     participant R as rules
+    participant F as fire
 
     V->>S: tick()
     S->>A: act(state)
@@ -52,7 +65,9 @@ sequenceDiagram
     R-->>A: các việc làm được
     A-->>S: (hành động, lý do)
     S->>R: result(state, hành động)
-    R-->>S: state mới
+    R-->>S: state sau khi lính đi
+    S->>F: step(state, rng, gió)
+    F-->>S: state sau khi lửa lan
     V->>S: đọc state và lý do
     V->>V: vẽ lại
 ```

@@ -8,6 +8,9 @@ from ..controller.session import Session
 CELL = 48
 PANEL = 340
 TEXT = (235, 235, 235)
+BUTTONS = ["run", "step", "reset", "clear", "agent", "fire", "wind", "seed", "speed"]
+BUTTON_GAP = 38
+TEXT_HEIGHT = 360
 
 
 class App:
@@ -16,15 +19,16 @@ class App:
         pygame.display.set_caption("Fire Commander")
         self.session = session
         self.map_width = session.level.width * CELL
-        height = max(session.level.height * CELL, 600)
+        self.panel_top = 15 + len(BUTTONS) * BUTTON_GAP + 12
+        height = max(session.level.height * CELL, self.panel_top + TEXT_HEIGHT)
         self.screen = pygame.display.set_mode((self.map_width + PANEL, height))
         self.font = pygame.font.SysFont("segoeui,arial,dejavusans", 17)
         self.bold = pygame.font.SysFont("segoeui,arial,dejavusans", 20, bold=True)
         self.alive = True
         x = self.map_width + 15
         self.buttons = {
-            name: pygame.Rect(x, 15 + i * 40, PANEL - 30, 34)
-            for i, name in enumerate(["run", "step", "reset", "clear", "agent", "speed"])
+            name: pygame.Rect(x, 15 + i * BUTTON_GAP, PANEL - 30, 32)
+            for i, name in enumerate(BUTTONS)
         }
 
     def press(self, name: str) -> None:
@@ -35,6 +39,9 @@ class App:
             "reset": session.reset,
             "clear": session.clear_fire,
             "agent": session.next_agent,
+            "fire": session.next_fire,
+            "wind": session.next_wind,
+            "seed": session.next_seed,
             "speed": session.next_speed,
         }
         actions[name]()
@@ -104,7 +111,10 @@ class App:
             "step": "Từng bước (→)",
             "reset": "Làm lại (R)",
             "clear": "Xóa hết lửa",
-            "agent": f"Phe lính: {session.agent.name}  (bấm để đổi)",
+            "agent": f"Phe lính: {session.agent.name}",
+            "fire": f"Phe lửa: {session.fire.name}",
+            "wind": f"Gió: {session.wind_name}",
+            "seed": f"Seed: {session.seed}",
             "speed": f"Tốc độ: {session.speed} lượt/giây",
         }
         for name, rect in self.buttons.items():
@@ -112,17 +122,27 @@ class App:
             image = self.font.render(labels[name], True, TEXT)
             self.screen.blit(image, image.get_rect(center=rect.center))
 
-        status = {"win": "THẮNG: đã cứu hết!", "lose": "THUA: hết lượt.", "playing": ""}
-        y = 265
-        y = self._write("Phe lửa: đứng yên (chưa lan)", y)
-        y = self._write(f"Lượt {s.turn}/{s.max_turns}", y)
+        y = self._write(f"Lượt {s.turn}/{s.max_turns}", self.panel_top)
         y = self._write(f"Đã cứu {rescued(s)}/{s.total_victims}   Điểm {score(s)}", y)
-        y = self._write(status[outcome(s)], y, self.bold, (255, 210, 80))
-        y = self._write("Cách nghĩ", y + 6, self.bold)
+        y = self._write(self._status(s), y, self.bold, (255, 210, 80))
+        y = self._write("Lính nghĩ gì", y + 6, self.bold)
         y = self._write(session.agent.idea, y)
+        y = self._write("Lửa lan thế nào", y + 6, self.bold)
+        y = self._write(session.fire.idea, y)
         y = self._write("Lượt vừa rồi", y + 6, self.bold)
         y = self._write(session.reason, y)
         self._write("Bấm vào ô trên bản đồ để đặt/xóa lửa (trước lượt đầu).", y + 10)
+
+    def _status(self, s) -> str:
+        if outcome(s) == "win":
+            return "THẮNG: đã cứu hết!"
+        if outcome(s) != "lose":
+            return ""
+        if s.fire & s.victims:
+            return "THUA: lửa bắt tới nạn nhân."
+        if s.firefighter in s.fire:
+            return "THUA: lính bị lửa bắt."
+        return "THUA: hết lượt."
 
     def _write(self, text, y, font=None, color=TEXT) -> int:
         """Viết chữ có xuống dòng, trả về y tiếp theo."""

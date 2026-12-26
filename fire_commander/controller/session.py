@@ -1,13 +1,15 @@
-"""Vận hành một ván: đặt lửa, chọn agent, chạy/dừng, tốc độ. Không cần pygame."""
+"""Vận hành một ván: đặt lửa, chọn chế độ, chạy/dừng, tốc độ. Không cần pygame."""
 
 from dataclasses import replace
 
 from ..model.state import Cell, State
 from .agents import AGENTS
+from .fire import FIRES, WINDS
 from .rng import Rng
 from .rules import is_floor, outcome, result
 
 TURNS_PER_SECOND = [2, 5, 12]
+SEEDS = [1, 2, 3, 4, 5]
 
 
 class Session:
@@ -17,6 +19,8 @@ class Session:
         self.level = level
         self.seed = seed
         self.agent_index = 0
+        self.fire_index = 0
+        self.wind_index = 0
         self.speed_index = 0
         self.reset()
 
@@ -24,18 +28,36 @@ class Session:
     def speed(self) -> int:
         return TURNS_PER_SECOND[self.speed_index]
 
-    def next_speed(self) -> None:
-        self.speed_index = (self.speed_index + 1) % len(TURNS_PER_SECOND)
+    @property
+    def wind_name(self) -> str:
+        return list(WINDS)[self.wind_index]
 
     def reset(self) -> None:
         self.running = False
         self.state = self.level
         self.agent = AGENTS[self.agent_index](Rng(self.seed))
+        self.fire = FIRES[self.fire_index]()
+        self.fire_rng = Rng(self.seed + 1)
         self.reason = "Đặt lửa rồi bấm Chạy."
 
     def next_agent(self) -> None:
         self.agent_index = (self.agent_index + 1) % len(AGENTS)
         self.reset()
+
+    def next_fire(self) -> None:
+        self.fire_index = (self.fire_index + 1) % len(FIRES)
+        self.reset()
+
+    def next_wind(self) -> None:
+        self.wind_index = (self.wind_index + 1) % len(WINDS)
+        self.reset()
+
+    def next_seed(self) -> None:
+        self.seed = SEEDS[(SEEDS.index(self.seed) + 1) % len(SEEDS)]
+        self.reset()
+
+    def next_speed(self) -> None:
+        self.speed_index = (self.speed_index + 1) % len(TURNS_PER_SECOND)
 
     def toggle_fire(self, cell: Cell) -> bool:
         """Đặt hoặc xóa lửa. Chỉ được làm trước lượt đầu tiên."""
@@ -55,14 +77,22 @@ class Session:
         self.running = not self.running and outcome(self.state) == "playing"
 
     def step(self) -> bool:
-        """Đi đúng một lượt. Trả về False nếu ván đã kết thúc."""
+        """Lính đi một lượt rồi lửa lan. Trả về False nếu ván đã kết thúc."""
         if outcome(self.state) != "playing":
             return False
         action, self.reason = self.agent.act(self.state)
         self.state = result(self.state, action)
+        if outcome(self.state) == "playing":
+            self.state = self.fire.step(self.state, self.fire_rng, WINDS[self.wind_name])
         if outcome(self.state) != "playing":
             self.running = False
         return True
+
+    def play(self) -> State:
+        """Chạy hết ván, không cần giao diện. Dùng cho thí nghiệm."""
+        while self.step():
+            pass
+        return self.state
 
     def step_once(self) -> None:
         """Nút "Từng bước": dừng tự chạy rồi đi một lượt."""

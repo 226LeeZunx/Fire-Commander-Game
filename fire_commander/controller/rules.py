@@ -11,6 +11,12 @@ def target(cell: Cell, a: Action) -> Cell:
     return cell[0] + a.offset[0], cell[1] + a.offset[1]
 
 
+def neighbors(cell: Cell) -> list[Cell]:
+    """Bốn ô kề bên, chưa kiểm tra có nằm trong bản đồ không."""
+    row, col = cell
+    return [(row - 1, col), (row + 1, col), (row, col - 1), (row, col + 1)]
+
+
 def is_floor(s: State, cell: Cell) -> bool:
     row, col = cell
     return 0 <= row < s.height and 0 <= col < s.width and cell not in s.walls
@@ -47,11 +53,13 @@ def rescued(s: State) -> int:
 
 def outcome(s: State) -> str:
     """'win', 'lose' hoặc 'playing'."""
+    if s.fire & s.victims or s.firefighter in s.fire:
+        return "lose"
     if not s.victims:
         return "win"
     return "lose" if s.turn >= s.max_turns else "playing"
 
 
 def score(s: State) -> int:
-    """Cứu 1 người +50, mỗi lượt -1."""
-    return 50 * rescued(s) - s.turn
+    """Cứu 1 người +50, mỗi lượt -1, mỗi ô đang cháy -2."""
+    return 50 * rescued(s) - s.turn - 2 * len(s.fire)

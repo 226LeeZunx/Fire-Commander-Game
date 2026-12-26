@@ -1,19 +1,19 @@
 # Luật chơi
 
 ## 1. Mục tiêu
-Lính cứu hỏa (phe lính) phải cứu hết nạn nhân trước khi hết lượt. Người xem không điều khiển lính:
-chỉ **đặt lửa**, **chọn chế độ** rồi xem hai bên tự chạy.
+Lính cứu hỏa (phe lính) phải cứu hết nạn nhân trước khi lửa bắt tới họ hoặc hết lượt.
+Người xem không điều khiển lính: chỉ **đặt lửa**, **chọn chế độ** rồi xem hai bên tự chạy.
 
 ## 2. Bản đồ
 
-| Ký tự | Ý nghĩa | Lính đi vào được? |
-|---|---|---|
-| `#` | Tường | Không |
-| `.` | Sàn | Có |
-| `W` | Nhà gỗ | Có |
-| `F` | Lửa | Không (phải phun tắt trước) |
-| `V` | Nạn nhân | Có (bước vào là cứu) |
-| `S` | Lính xuất phát | Có |
+| Ký tự | Ý nghĩa | Lính đi vào được? | Cháy được? |
+|---|---|---|---|
+| `#` | Tường | Không | Không |
+| `.` | Sàn, đường | Có | Không |
+| `W` | Nhà gỗ | Có | Có |
+| `F` | Lửa | Không (phải phun tắt trước) | đang cháy |
+| `V` | Nạn nhân | Có (bước vào là cứu) | Có |
+| `S` | Lính xuất phát | Có | Không |
 
 Mỗi bản đồ có đúng một `S`. Bản đồ mẫu: `data/map01.txt`.
 
@@ -23,7 +23,9 @@ Mỗi bản đồ có đúng một `S`. Bản đồ mẫu: `data/map01.txt`.
 - Sau lượt đầu tiên thì không sửa được lửa, trừ khi bấm **Làm lại**.
 
 ## 4. Mỗi lượt
-Lính làm đúng **một** việc:
+Lính đi trước, rồi lửa lan.
+
+### 4.1 Lính làm đúng một việc
 
 | Việc | Điều kiện | Kết quả |
 |---|---|---|
@@ -33,10 +35,14 @@ Lính làm đúng **một** việc:
 
 Phun nước không giới hạn.
 
+### 4.2 Lửa lan
+Một ô bắt lửa được nếu nó kề một ô đang cháy **và** nó là nhà gỗ hoặc đang có nạn nhân.
+Sàn, đường và tường không bao giờ cháy. Lính đứng trên nhà gỗ thì có thể bị lửa bắt.
+
 ## 5. Kết thúc và điểm
-- **Thắng:** không còn nạn nhân.
-- **Thua:** đã đi 100 lượt mà vẫn còn nạn nhân.
-- **Điểm** = 50 x số người cứu được - số lượt.
+- **Thắng:** cứu hết nạn nhân.
+- **Thua:** lửa bắt tới một nạn nhân, hoặc lửa bắt tới ô lính đang đứng, hoặc đã đi 100 lượt.
+- **Điểm** = 50 × số người cứu − số lượt − 2 × số ô đang cháy.
 
 ## 6. Phe lính
 
@@ -47,13 +53,18 @@ Phun nước không giới hạn.
 
 ## 7. Phe lửa
 
-| Chế độ | Trạng thái |
+| Chế độ | Cách lan |
 |---|---|
-| Đứng yên: lửa không lan | Đã có |
-| Lan tất định, lan ngẫu nhiên | Dự kiến ngày 2 |
-| Lửa thông minh (chọn hướng lan xấu nhất cho lính) | Dự kiến ngày 5 |
+| Đứng yên | Không lan |
+| Lan đều | Cứ 5 lượt, mọi ô cháy được cạnh lửa đều bắt lửa, trừ ô ngược gió. Không có may rủi |
+| Lan ngẫu nhiên | Mỗi lượt, mỗi ô cháy được cạnh lửa bắt lửa với xác suất 8%, xuôi gió 18%, ngược gió 2% |
 
-### Đề xuất luật lan cho ngày 2 (chưa làm, bạn duyệt trước)
-- Cứ 3 lượt, lửa lan sang ô **nhà gỗ** kề bên.
-- Sàn và tường không bắt lửa.
-- Lửa lan tới nạn nhân hoặc lính thì thua.
+Dự kiến ngày 5: thêm chế độ **lửa thông minh**, chọn hướng lan xấu nhất cho lính.
+
+## 8. Gió
+Một hướng cố định: không gió, lên, xuống, trái hoặc phải.
+Ô nằm xuôi gió so với ô đang cháy thì dễ bắt lửa hơn, ô ngược gió thì khó hơn.
+
+## 9. Seed
+Mọi may rủi đi qua một bộ sinh số ngẫu nhiên có seed. Cùng seed, cùng chế độ, cùng vị trí lửa
+thì ván chạy lại giống hệt. Đổi seed để xem một ván khác.
