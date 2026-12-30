@@ -5,12 +5,21 @@ import pygame
 from ..controller.rules import outcome, rescued, score
 from ..controller.session import Session
 
-CELL = 48
-PANEL = 340
+CELL = 42
+PANEL = 420
 TEXT = (235, 235, 235)
-BUTTONS = ["run", "step", "reset", "clear", "agent", "fire", "wind", "seed", "speed"]
-BUTTON_GAP = 38
-TEXT_HEIGHT = 360
+BUTTONS = [
+    "run", "step", "reset", "clear",
+    "agent", "heuristic", "fire", "wind", "seed", "speed",
+]
+BUTTON_GAP = 34
+TEXT_HEIGHT = 370
+EXPANDED = (110, 135, 205)
+PATH = (70, 215, 255)
+
+
+def _rect(cell) -> pygame.Rect:
+    return pygame.Rect(cell[1] * CELL, cell[0] * CELL, CELL, CELL)
 
 
 class App:
@@ -22,12 +31,12 @@ class App:
         self.panel_top = 15 + len(BUTTONS) * BUTTON_GAP + 12
         height = max(session.level.height * CELL, self.panel_top + TEXT_HEIGHT)
         self.screen = pygame.display.set_mode((self.map_width + PANEL, height))
-        self.font = pygame.font.SysFont("segoeui,arial,dejavusans", 17)
-        self.bold = pygame.font.SysFont("segoeui,arial,dejavusans", 20, bold=True)
+        self.font = pygame.font.SysFont("segoeui,arial,dejavusans", 16)
+        self.bold = pygame.font.SysFont("segoeui,arial,dejavusans", 18, bold=True)
         self.alive = True
         x = self.map_width + 15
         self.buttons = {
-            name: pygame.Rect(x, 15 + i * BUTTON_GAP, PANEL - 30, 32)
+            name: pygame.Rect(x, 15 + i * BUTTON_GAP, PANEL - 30, 28)
             for i, name in enumerate(BUTTONS)
         }
 
@@ -39,6 +48,7 @@ class App:
             "reset": session.reset,
             "clear": session.clear_fire,
             "agent": session.next_agent,
+            "heuristic": session.next_heuristic,
             "fire": session.next_fire,
             "wind": session.next_wind,
             "seed": session.next_seed,
@@ -80,10 +90,14 @@ class App:
         for r in range(s.height):
             for c in range(s.width):
                 self._draw_cell(s, (r, c))
+        self._draw_plan()
+        for cell in s.victims:
+            self._token(cell, (250, 220, 40), "V", (0, 0, 0))
+        self._token(s.firefighter, (30, 80, 210), "L", TEXT)
         self._draw_panel(s)
 
     def _draw_cell(self, s, cell) -> None:
-        rect = pygame.Rect(cell[1] * CELL, cell[0] * CELL, CELL, CELL)
+        rect = _rect(cell)
         color = (185, 185, 180)
         if cell in s.walls:
             color = (65, 65, 75)
@@ -94,12 +108,19 @@ class App:
         if cell in s.fire:
             pygame.draw.circle(self.screen, (230, 75, 20), rect.center, CELL // 2 - 4)
             pygame.draw.circle(self.screen, (255, 195, 30), rect.center, CELL // 5)
-        if cell in s.victims:
-            self._token(rect, (250, 220, 40), "V", (0, 0, 0))
-        if cell == s.firefighter:
-            self._token(rect, (30, 80, 210), "L", TEXT)
 
-    def _token(self, rect, color, letter, letter_color) -> None:
+    def _draw_plan(self) -> None:
+        """Vẽ các ô thuật toán đã mở và đường nó định đi."""
+        plan = getattr(self.session.agent, "plan", None)
+        if plan is None:
+            return
+        for cell in plan.expanded_cells:
+            pygame.draw.rect(self.screen, EXPANDED, _rect(cell).inflate(-CELL + 12, -CELL + 12))
+        for cell in plan.cells:
+            pygame.draw.circle(self.screen, PATH, _rect(cell).center, 7)
+
+    def _token(self, cell, color, letter, letter_color) -> None:
+        rect = _rect(cell)
         pygame.draw.circle(self.screen, color, rect.center, CELL // 3)
         image = self.bold.render(letter, True, letter_color)
         self.screen.blit(image, image.get_rect(center=rect.center))
@@ -112,6 +133,7 @@ class App:
             "reset": "Làm lại (R)",
             "clear": "Xóa hết lửa",
             "agent": f"Phe lính: {session.agent.name}",
+            "heuristic": f"Heuristic: {session.heuristic_name}",
             "fire": f"Phe lửa: {session.fire.name}",
             "wind": f"Gió: {session.wind_name}",
             "seed": f"Seed: {session.seed}",
@@ -127,11 +149,21 @@ class App:
         y = self._write(self._status(s), y, self.bold, (255, 210, 80))
         y = self._write("Lính nghĩ gì", y + 6, self.bold)
         y = self._write(session.agent.idea, y)
+        y = self._write(self._plan_line(), y)
         y = self._write("Lửa lan thế nào", y + 6, self.bold)
         y = self._write(session.fire.idea, y)
         y = self._write("Lượt vừa rồi", y + 6, self.bold)
         y = self._write(session.reason, y)
         self._write("Bấm vào ô trên bản đồ để đặt/xóa lửa (trước lượt đầu).", y + 10)
+
+    def _plan_line(self) -> str:
+        plan = getattr(self.session.agent, "plan", None)
+        if plan is None or not plan.found:
+            return ""
+        return (
+            f"Lần tìm gần nhất: mở {plan.expanded} node, sinh {plan.generated}, "
+            f"chi phí đường {plan.cost:.0f}, {plan.milliseconds:.0f} ms."
+        )
 
     def _status(self, s) -> str:
         if outcome(s) == "win":

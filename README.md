@@ -21,7 +21,8 @@ pytest                          # chạy test
 | Từng bước | → | Đi đúng một lượt |
 | Làm lại | R | Về đầu ván, giữ lửa đã đặt |
 | Xóa hết lửa | | Xóa lửa trên bản đồ |
-| Phe lính | | Đổi thuật toán của lính |
+| Phe lính | | Reflex, Ngẫu nhiên, BFS, DFS, DFS trên cây, UCS, Greedy, A* |
+| Heuristic | | Không dùng, Manhattan, né lửa (chỉ Greedy và A* dùng) |
 | Phe lửa | | Đứng yên, lan đều, lan ngẫu nhiên |
 | Gió | | Không gió, lên, xuống, trái, phải |
 | Seed | | Đổi may rủi; cùng seed thì ván chạy lại y hệt |
@@ -40,10 +41,15 @@ python run_experiments.py 100
 
 Chạy mọi tổ hợp phe lính × phe lửa trên 100 seed, không mở cửa sổ, ghi `results/day2.csv`.
 
-| Phe lính | Đứng yên | Lan đều | Lan ngẫu nhiên |
-|---|---|---|---|
-| Reflex | 100% | 80% | 64% |
-| Ngẫu nhiên | 0% | 0% | 0% |
+| Phe lính | Đứng yên | Lan đều | Lan ngẫu nhiên | Node mở TB |
+|---|---|---|---|---|
+| A*, UCS | 100% | 100% | 50% | 32 / 132 |
+| BFS, Greedy | 100% | 100% | 48% | 148 / 22 |
+| Reflex | 100% | 26% | 20% | 0 |
+| DFS | 100% | 0% | 0% | 29 |
+
+A* ra đúng đường rẻ như UCS mà chỉ mở khoảng một phần tư số node.
+Chi tiết: [ngày 3](docs/NGAY_3.md).
 
 ## Kiến trúc: Model, Controller, View
 
@@ -62,9 +68,9 @@ fire_commander/
 ├── controller/
 │   ├── rules.py       # luật, thắng thua, điểm
 │   ├── fire.py        # phe lửa: đứng yên, lan đều, lan ngẫu nhiên, gió
+│   ├── search.py      # Problem, Node, BFS, DFS, UCS, Greedy, A*, heuristic
 │   ├── session.py     # vận hành một ván
-│   ├── agents.py      # Reflex, Ngẫu nhiên
-│   ├── search.py      # Problem, Node
+│   ├── agents.py      # các "bộ não" của lính
 │   ├── maps.py        # đọc bản đồ ASCII
 │   └── rng.py         # ngẫu nhiên có seed
 └── view/
@@ -72,7 +78,7 @@ fire_commander/
 ```
 
 Sơ đồ: [hệ thống](docs/SO_DO_HE_THONG.md) · [class diagram](CLASS_DIAGRAM.md)
-Ghi chú từng ngày: [ngày 1](docs/NGAY_1.md) · [ngày 2](docs/NGAY_2.md)
+Ghi chú từng ngày: [ngày 1](docs/NGAY_1.md) · [ngày 2](docs/NGAY_2.md) · [ngày 3](docs/NGAY_3.md)
 
 ## Các nhóm thuật toán và lộ trình
 
@@ -80,7 +86,7 @@ Ghi chú từng ngày: [ngày 1](docs/NGAY_1.md) · [ngày 2](docs/NGAY_2.md)
 |---|---|---|---|
 | 1 (25/12) | Khung, đặt lửa, Reflex, Ngẫu nhiên | Agent phản xạ | Xong |
 | 2 (26/12) | Lửa lan, gió, chạy không giao diện, ghi CSV | Môi trường động, seed | Xong |
-| 3 (27/12) | BFS, DFS, UCS, Greedy, A* | Tìm kiếm mù và có thông tin | Chưa |
+| 3 (27/12) | BFS, DFS, UCS, Greedy, A*, 3 heuristic | Tìm kiếm mù và có thông tin | Xong |
 | 4 (28/12) | Hill-climbing, Local beam, Simulated annealing | Tìm kiếm cục bộ | Chưa |
 | 5 (29/12) | Minimax, Alpha-Beta, Expectimax | Đối kháng | Chưa |
 | 6 (30/12) | Backtracking, FC, AC-3, Min-conflicts; online search | CSP, môi trường phức tạp | Chưa |

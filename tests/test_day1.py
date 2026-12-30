@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 
 from fire_commander.controller.maps import load_map, parse_map
-from fire_commander.controller.rules import legal_actions, outcome, rescued, result
+from fire_commander.controller.rules import legal_actions, outcome, result
 from fire_commander.controller.search import Node, Problem
 from fire_commander.controller.session import Session
 from fire_commander.model.action import Action
@@ -59,9 +59,13 @@ def test_same_seed_same_game():
 
 def test_search_problem():
     start = load_map(MAP01)
-    problem = Problem(start, lambda s: rescued(s) > 0)
+    problem = Problem(start, start.victims)
     children = problem.successors(Node(start))
-    assert children and all(len(child.path()) == 1 for child in children)
+    assert children
+    for child in children:
+        actions, cells = child.trace()
+        assert len(actions) == 1 and cells[0] == start.firefighter
+    assert not problem.goal_test(start)
 
 
 def test_buttons_and_mouse(monkeypatch):

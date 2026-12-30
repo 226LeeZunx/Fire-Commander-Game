@@ -13,6 +13,7 @@ flowchart TB
     subgraph C["Controller"]
         SES["session.py: vận hành ván"]
         AG["agents.py: phe lính chọn hành động"]
+        SR["search.py: BFS, DFS, UCS, Greedy, A*"]
         FI["fire.py: phe lửa lan"]
         RU["rules.py: luật và điểm"]
         MP["maps.py: đọc bản đồ"]
@@ -30,15 +31,15 @@ flowchart TB
     SES --> AG
     SES --> FI
     SES --> RU
+    AG --> SR
     AG --> RU
+    SR --> RU
     FI --> RU
     RU --> ST
     RU --> AC
     MP --> F
     MP --> ST
 ```
-
-`search.py` (Problem, Node) thuộc controller, chưa được nối vào ván chơi cho tới ngày 3.
 
 `run_experiments.py` gọi thẳng Session, không qua View, nên chạy được hàng trăm ván
 mà không cần mở cửa sổ:
@@ -56,13 +57,19 @@ sequenceDiagram
     participant V as View
     participant S as Session
     participant A as Agent
+    participant SR as search
     participant R as rules
     participant F as fire
 
     V->>S: tick()
     S->>A: act(state)
-    A->>R: legal_actions(state)
-    R-->>A: các việc làm được
+    alt kế hoạch cũ còn dùng được
+        A->>A: lấy bước tiếp theo
+    else hết kế hoạch, hoặc lửa bén vào đường
+        A->>SR: bfs / ucs / astar(problem)
+        SR->>R: legal_actions, result
+        SR-->>A: Plan (đường đi + số node đã mở)
+    end
     A-->>S: (hành động, lý do)
     S->>R: result(state, hành động)
     R-->>S: state sau khi lính đi

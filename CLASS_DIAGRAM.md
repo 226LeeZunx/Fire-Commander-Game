@@ -38,7 +38,7 @@ classDiagram
 
 `Cell` là cặp (hàng, cột).
 
-## Controller: tính toán và vận hành
+## Controller: vận hành một ván
 
 ```mermaid
 classDiagram
@@ -52,9 +52,12 @@ classDiagram
         +running: bool
         +seed: int
         +wind_name: str
+        +heuristic_name: str
+        +risky_steps: int
         +toggle_fire(cell)
         +clear_fire()
         +next_agent()
+        +next_heuristic()
         +next_fire()
         +next_wind()
         +next_seed()
@@ -73,6 +76,7 @@ classDiagram
         +is_floor(state, cell)
         +legal_actions(state)
         +result(state, action)
+        +risk(state, cell)
         +rescued(state)
         +outcome(state)
         +score(state)
@@ -81,16 +85,6 @@ classDiagram
         <<module>>
         +parse_map(text) State
         +load_map(path) State
-    }
-    class ReflexAgent {
-        +name
-        +idea
-        +act(state)
-    }
-    class RandomAgent {
-        +name
-        +idea
-        +act(state)
     }
     class Rng {
         +random()
@@ -101,56 +95,147 @@ classDiagram
         +idea
         +step(state, rng, wind)
     }
-    class SteadyFire {
+    class SteadyFire
+    class RandomFire
+    class Agent {
         +name
         +idea
-        +step(state, rng, wind)
+        +act(state) action, lý do
     }
-    class RandomFire {
-        +name
-        +idea
-        +step(state, rng, wind)
+    class State
+    class Action
+
+    Session o-- State
+    Session --> Agent : hỏi nước đi
+    Session --> StaticFire : cho lửa lan
+    Session --> SteadyFire
+    Session --> RandomFire
+    Session ..> rules
+    maps ..> State : tạo
+    RandomFire --> Rng
+    StaticFire ..> rules
+    SteadyFire ..> rules
+    RandomFire ..> rules
+    rules ..> State
+    rules ..> Action
+```
+
+## Controller: các bộ não của lính
+
+```mermaid
+classDiagram
+    direction TB
+
+    class Agent {
+        <<interface>>
+        +name: str
+        +idea: str
+        +act(state) action, lý do
     }
+    class ReflexAgent {
+        +rng: Rng
+    }
+    class RandomAgent {
+        +rng: Rng
+    }
+    class SearchAgent {
+        +heuristic
+        +plan: Plan
+        +replans: int
+        +total_expanded: int
+        +solve(problem) Plan
+        +needs_new_plan(state) bool
+    }
+    class BfsAgent
+    class DfsAgent
+    class DfsTreeAgent
+    class UcsAgent
+    class GreedyAgent
+    class AStarAgent
+
+    Agent <|.. ReflexAgent
+    Agent <|.. RandomAgent
+    Agent <|.. SearchAgent
+    SearchAgent <|-- BfsAgent
+    SearchAgent <|-- DfsAgent
+    SearchAgent <|-- DfsTreeAgent
+    SearchAgent <|-- UcsAgent
+    SearchAgent <|-- GreedyAgent
+    SearchAgent <|-- AStarAgent
+```
+
+Mỗi lớp con chỉ viết lại đúng một hàm `solve`.
+
+## Controller: tìm kiếm (chương 3)
+
+```mermaid
+classDiagram
+    direction LR
+
     class Problem {
         +initial_state: State
-        +goal_test
-        +successors(node)
+        +targets: Set~Cell~
+        +step_cost
+        +goal_test(state) bool
+        +successors(node) List~Node~
     }
     class Node {
         +state: State
         +parent: Node
         +action: Action
-        +path_cost: int
-        +path()
+        +path_cost: float
+        +depth: int
+        +trace() actions, cells
+    }
+    class Plan {
+        +actions: List~Action~
+        +cells: List~Cell~
+        +expanded_cells: Set~Cell~
+        +expanded: int
+        +generated: int
+        +max_frontier: int
+        +cost: float
+        +milliseconds: float
+        +found: bool
+    }
+    class search {
+        <<function>>
+        +search(problem, frontier, remember, depth_limit) Plan
+        +bfs(problem)
+        +dfs(problem)
+        +dfs_tree(problem)
+        +ucs(problem)
+        +greedy(problem, h)
+        +astar(problem, h)
+    }
+    class Fifo {
+        +push(node)
+        +pop() Node
+    }
+    class Lifo
+    class Cheapest {
+        +key
+    }
+    class heuristics {
+        <<function>>
+        +h_zero(state, problem)
+        +h_manhattan(state, problem)
+        +h_fire_aware(state, problem)
     }
     class State
-    class Action
 
-    Session --> ReflexAgent : dùng
-    Session --> RandomAgent : dùng
-    Session --> StaticFire : dùng
-    Session --> SteadyFire : dùng
-    Session --> RandomFire : dùng
-    SteadyFire ..> rules
-    RandomFire ..> rules
-    RandomFire --> Rng
-    Session ..> rules
-    Session o-- State
-    maps ..> State : tạo
-    ReflexAgent --> Rng
-    RandomAgent --> Rng
-    ReflexAgent ..> rules
-    RandomAgent ..> rules
-    ReflexAgent ..> Action : trả về
-    RandomAgent ..> Action : trả về
-    rules ..> State
-    rules ..> Action
+    Fifo <|-- Lifo
+    search ..> Problem : giải
+    search ..> Plan : trả về
+    search --> Fifo : BFS
+    search --> Lifo : DFS
+    search --> Cheapest : UCS, Greedy, A*
+    search ..> heuristics : Greedy, A*
     Problem ..> Node : sinh
-    Problem ..> rules
     Node o-- State
 ```
 
-`act(state)` trả về (hành động, lý do). `Problem` và `Node` sẽ được dùng từ ngày 3.
+Khác biệt duy nhất giữa sáu thuật toán là chúng đưa cho `search` loại hàng chờ nào.
 
 ## View: hiển thị
 
@@ -173,7 +258,6 @@ classDiagram
 
 | Ngày | Thêm |
 |---|---|
-| 3 | BFS, DFS, UCS, Greedy, A*, heuristic |
 | 4 | Hill-climbing, Local beam, Simulated annealing |
 | 5 | Minimax, Alpha-Beta, Expectimax |
 | 6 | CSP và các bộ giải, online search |

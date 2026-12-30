@@ -1,0 +1,14 @@
+################
+#S.............#
+#.WWWW.WWWW.WW.#
+#.WWVW.WWWW.WW.#
+#.WWWW.WWWW.WW.#
+#..F...........#
+#.WW.WWWWWW.WW.#
+#.WW.WWWWWW.WW.#
+#.WW.WWWWWW.WW.#
+#..............#
+#.WWWW.WWWWWWW.#
+#.WWWV.WWWWWVW.#
+#.WWWW.FWWWWWW.#
+################

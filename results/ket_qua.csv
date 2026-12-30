@@ -1,0 +1,1401 @@
+agent,heuristic,fire,wind,seed,outcome,turns,rescued,score,replans,expanded,risky_steps
+Reflex,Manhattan,Đứng yên,thổi sang phải,1,win,31,3,115,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,2,win,32,3,116,0,0,1
+Reflex,Manhattan,Đứng yên,thổi sang phải,3,win,33,3,113,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,4,win,32,3,116,0,0,1
+Reflex,Manhattan,Đứng yên,thổi sang phải,5,win,27,3,119,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,6,win,37,3,113,0,0,2
+Reflex,Manhattan,Đứng yên,thổi sang phải,7,win,23,3,123,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,8,win,28,3,120,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,9,win,39,3,107,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,10,win,34,3,114,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,11,win,35,3,111,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,12,win,30,3,118,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,13,win,32,3,116,0,0,1
+Reflex,Manhattan,Đứng yên,thổi sang phải,14,win,25,3,121,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,15,win,32,3,116,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,16,win,44,3,104,0,0,1
+Reflex,Manhattan,Đứng yên,thổi sang phải,17,win,39,3,107,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,18,win,25,3,121,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,19,win,38,3,110,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,20,win,29,3,117,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,21,win,29,3,117,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,22,win,29,3,117,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,23,win,26,3,122,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,24,win,35,3,111,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,25,win,27,3,119,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,26,win,28,3,120,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,27,win,31,3,115,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,28,win,34,3,114,0,0,1
+Reflex,Manhattan,Đứng yên,thổi sang phải,29,win,43,3,103,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,30,win,32,3,116,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,31,win,29,3,117,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,32,win,25,3,121,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,33,win,39,3,107,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,34,win,36,3,112,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,35,win,31,3,115,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,36,win,35,3,111,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,37,win,31,3,115,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,38,win,25,3,121,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,39,win,38,3,110,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,40,win,30,3,118,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,41,win,28,3,120,0,0,1
+Reflex,Manhattan,Đứng yên,thổi sang phải,42,win,39,3,107,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,43,win,39,3,107,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,44,win,31,3,115,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,45,win,29,3,117,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,46,win,23,3,123,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,47,win,40,3,108,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,48,win,30,3,118,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,49,win,33,3,113,0,0,0
+Reflex,Manhattan,Đứng yên,thổi sang phải,50,win,32,3,116,0,0,1
+Reflex,Manhattan,Lan đều,thổi sang phải,1,lose,20,1,-10,0,0,1
+Reflex,Manhattan,Lan đều,thổi sang phải,2,lose,20,1,2,0,0,4
+Reflex,Manhattan,Lan đều,thổi sang phải,3,lose,20,1,-10,0,0,1
+Reflex,Manhattan,Lan đều,thổi sang phải,4,lose,10,1,16,0,0,1
+Reflex,Manhattan,Lan đều,thổi sang phải,5,lose,20,1,-10,0,0,1
+Reflex,Manhattan,Lan đều,thổi sang phải,6,lose,20,1,2,0,0,2
+Reflex,Manhattan,Lan đều,thổi sang phải,7,win,26,3,80,0,0,1
+Reflex,Manhattan,Lan đều,thổi sang phải,8,lose,20,1,-8,0,0,2
+Reflex,Manhattan,Lan đều,thổi sang phải,9,lose,20,1,-10,0,0,2
+Reflex,Manhattan,Lan đều,thổi sang phải,10,lose,25,2,37,0,0,4
+Reflex,Manhattan,Lan đều,thổi sang phải,11,lose,25,2,29,0,0,1
+Reflex,Manhattan,Lan đều,thổi sang phải,12,lose,20,1,10,0,0,4
+Reflex,Manhattan,Lan đều,thổi sang phải,13,lose,10,0,-30,0,0,2
+Reflex,Manhattan,Lan đều,thổi sang phải,14,win,25,3,83,0,0,0
+Reflex,Manhattan,Lan đều,thổi sang phải,15,lose,20,1,-8,0,0,1
+Reflex,Manhattan,Lan đều,thổi sang phải,16,lose,10,1,20,0,0,3
+Reflex,Manhattan,Lan đều,thổi sang phải,17,lose,25,2,33,0,0,3
+Reflex,Manhattan,Lan đều,thổi sang phải,18,win,27,3,77,0,0,0
+Reflex,Manhattan,Lan đều,thổi sang phải,19,lose,20,1,2,0,0,2
+Reflex,Manhattan,Lan đều,thổi sang phải,20,win,31,3,73,0,0,1
+Reflex,Manhattan,Lan đều,thổi sang phải,21,lose,15,1,-1,0,0,1
+Reflex,Manhattan,Lan đều,thổi sang phải,22,lose,20,1,-8,0,0,1
+Reflex,Manhattan,Lan đều,thổi sang phải,23,win,31,3,91,0,0,1
+Reflex,Manhattan,Lan đều,thổi sang phải,24,lose,20,1,-12,0,0,2
+Reflex,Manhattan,Lan đều,thổi sang phải,25,win,30,3,76,0,0,2
+Reflex,Manhattan,Lan đều,thổi sang phải,26,win,36,3,86,0,0,2
+Reflex,Manhattan,Lan đều,thổi sang phải,27,lose,20,1,-10,0,0,2
+Reflex,Manhattan,Lan đều,thổi sang phải,28,lose,5,0,-17,0,0,1
+Reflex,Manhattan,Lan đều,thổi sang phải,29,lose,20,1,-2,0,0,1
+Reflex,Manhattan,Lan đều,thổi sang phải,30,lose,20,1,4,0,0,4
+Reflex,Manhattan,Lan đều,thổi sang phải,31,win,36,3,68,0,0,3
+Reflex,Manhattan,Lan đều,thổi sang phải,32,win,25,3,83,0,0,0
+Reflex,Manhattan,Lan đều,thổi sang phải,33,lose,20,1,-10,0,0,3
+Reflex,Manhattan,Lan đều,thổi sang phải,34,lose,20,1,2,0,0,2
+Reflex,Manhattan,Lan đều,thổi sang phải,35,lose,20,1,-14,0,0,1
+Reflex,Manhattan,Lan đều,thổi sang phải,36,lose,20,1,-12,0,0,2
+Reflex,Manhattan,Lan đều,thổi sang phải,37,lose,20,1,-10,0,0,0
+Reflex,Manhattan,Lan đều,thổi sang phải,38,win,27,3,77,0,0,0
+Reflex,Manhattan,Lan đều,thổi sang phải,39,lose,20,1,2,0,0,2
+Reflex,Manhattan,Lan đều,thổi sang phải,40,lose,20,1,4,0,0,2
+Reflex,Manhattan,Lan đều,thổi sang phải,41,lose,10,1,16,0,0,1
+Reflex,Manhattan,Lan đều,thổi sang phải,42,lose,20,1,-10,0,0,2
+Reflex,Manhattan,Lan đều,thổi sang phải,43,win,43,3,61,0,0,0
+Reflex,Manhattan,Lan đều,thổi sang phải,44,win,36,3,68,0,0,0
+Reflex,Manhattan,Lan đều,thổi sang phải,45,lose,20,1,-8,0,0,1
+Reflex,Manhattan,Lan đều,thổi sang phải,46,win,23,3,85,0,0,0
+Reflex,Manhattan,Lan đều,thổi sang phải,47,lose,20,1,-6,0,0,0
+Reflex,Manhattan,Lan đều,thổi sang phải,48,lose,20,1,8,0,0,2
+Reflex,Manhattan,Lan đều,thổi sang phải,49,lose,20,1,-6,0,0,3
+Reflex,Manhattan,Lan đều,thổi sang phải,50,lose,20,1,2,0,0,2
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,1,lose,15,1,17,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,2,lose,27,2,45,0,0,4
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,3,win,44,3,54,0,0,4
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,4,lose,7,1,25,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,5,lose,6,1,36,0,0,2
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,6,lose,11,1,17,0,0,1
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,7,lose,16,1,8,0,0,1
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,8,lose,10,1,22,0,0,2
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,9,lose,14,1,14,0,0,2
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,10,lose,11,1,21,0,0,1
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,11,lose,4,0,-16,0,0,1
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,12,win,31,3,101,0,0,1
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,13,lose,19,1,13,0,0,1
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,14,win,27,3,89,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,15,lose,12,1,20,0,0,2
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,16,lose,13,1,23,0,0,4
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,17,lose,21,2,53,0,0,1
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,18,lose,7,1,31,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,19,lose,11,1,23,0,0,1
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,20,lose,17,1,-3,0,0,2
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,21,lose,21,1,-7,0,0,2
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,22,lose,10,1,20,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,23,lose,10,1,28,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,24,lose,7,0,-25,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,25,lose,6,0,-20,0,0,1
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,26,win,36,3,82,0,0,2
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,27,lose,5,0,-17,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,28,win,36,3,96,0,0,1
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,29,lose,18,1,2,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,30,win,38,3,90,0,0,3
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,31,lose,5,0,-23,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,32,lose,9,1,25,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,33,lose,26,1,2,0,0,1
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,34,lose,23,1,5,0,0,2
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,35,lose,16,1,10,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,36,lose,13,1,5,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,37,lose,8,1,26,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,38,win,31,3,71,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,39,lose,9,1,21,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,40,lose,12,1,20,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,41,lose,19,1,1,0,0,5
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,42,lose,5,0,-21,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,43,lose,5,1,27,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,44,lose,4,0,-18,0,0,1
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,45,lose,8,1,24,0,0,2
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,46,win,23,3,99,0,0,1
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,47,lose,12,1,20,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,48,win,38,3,94,0,0,6
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,49,win,36,3,76,0,0,0
+Reflex,Manhattan,Lan ngẫu nhiên,thổi sang phải,50,lose,21,1,13,0,0,1
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,1,lose,100,0,-104,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,2,lose,100,2,0,0,0,2
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,3,lose,100,1,-54,0,0,1
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,4,lose,100,0,-102,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,5,lose,100,2,-4,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,6,lose,100,1,-52,0,0,1
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,7,lose,100,1,-52,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,8,lose,100,1,-54,0,0,4
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,9,lose,100,1,-54,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,10,lose,100,2,-2,0,0,5
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,11,lose,100,0,-104,0,0,1
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,12,lose,100,1,-52,0,0,2
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,13,lose,100,1,-50,0,0,2
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,14,lose,100,0,-104,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,15,lose,100,0,-102,0,0,2
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,16,lose,100,1,-54,0,0,2
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,17,lose,100,1,-52,0,0,1
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,18,lose,100,1,-52,0,0,1
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,19,lose,100,0,-104,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,20,lose,100,1,-52,0,0,1
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,21,lose,100,1,-54,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,22,lose,100,0,-104,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,23,lose,100,1,-54,0,0,2
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,24,lose,100,1,-50,0,0,1
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,25,lose,100,1,-54,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,26,lose,100,1,-52,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,27,lose,100,1,-52,0,0,6
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,28,lose,100,0,-102,0,0,9
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,29,lose,100,2,-2,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,30,lose,100,1,-54,0,0,1
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,31,lose,100,0,-104,0,0,5
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,32,lose,100,1,-52,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,33,lose,100,1,-54,0,0,3
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,34,lose,100,2,-2,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,35,lose,100,1,-54,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,36,lose,100,0,-104,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,37,lose,100,0,-102,0,0,1
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,38,lose,100,1,-54,0,0,1
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,39,lose,100,1,-52,0,0,4
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,40,lose,100,1,-54,0,0,2
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,41,lose,100,1,-52,0,0,3
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,42,lose,100,1,-52,0,0,7
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,43,lose,100,0,-104,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,44,lose,100,1,-54,0,0,2
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,45,lose,100,0,-104,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,46,lose,100,1,-54,0,0,0
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,47,lose,100,1,-52,0,0,1
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,48,lose,100,1,-54,0,0,5
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,49,lose,100,1,-52,0,0,4
+Ngẫu nhiên,Manhattan,Đứng yên,thổi sang phải,50,lose,100,1,-54,0,0,3
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,1,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,2,lose,15,0,-53,0,0,6
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,3,lose,15,0,-53,0,0,1
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,4,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,5,lose,20,1,-8,0,0,3
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,6,lose,15,1,3,0,0,3
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,7,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,8,lose,5,0,-17,0,0,1
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,9,lose,15,0,-51,0,0,2
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,10,lose,15,0,-53,0,0,1
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,11,lose,15,0,-53,0,0,1
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,12,lose,15,0,-53,0,0,1
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,13,lose,15,0,-53,0,0,1
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,14,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,15,lose,15,0,-53,0,0,3
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,16,lose,15,0,-53,0,0,4
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,17,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,18,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,19,lose,15,0,-53,0,0,1
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,20,lose,20,1,-6,0,0,1
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,21,lose,10,0,-30,0,0,3
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,22,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,23,lose,15,0,-53,0,0,2
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,24,lose,15,0,-53,0,0,3
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,25,lose,15,0,-53,0,0,2
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,26,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,27,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,28,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,29,lose,15,0,-53,0,0,1
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,30,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,31,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,32,lose,15,0,-51,0,0,2
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,33,lose,15,0,-53,0,0,3
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,34,lose,20,1,-14,0,0,3
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,35,lose,15,0,-53,0,0,3
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,36,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,37,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,38,lose,20,1,-10,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,39,lose,15,0,-53,0,0,1
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,40,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,41,lose,20,1,-14,0,0,1
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,42,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,43,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,44,lose,5,0,-17,0,0,1
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,45,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,46,lose,15,0,-53,0,0,2
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,47,lose,15,0,-51,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,48,lose,15,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,49,lose,20,1,-10,0,0,1
+Ngẫu nhiên,Manhattan,Lan đều,thổi sang phải,50,lose,10,0,-34,0,0,1
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,1,lose,16,0,-48,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,2,lose,16,0,-40,0,0,3
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,3,lose,10,0,-32,0,0,2
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,4,lose,7,0,-25,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,5,lose,22,1,-6,0,0,3
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,6,lose,15,0,-47,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,7,lose,14,0,-38,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,8,lose,9,0,-29,0,0,1
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,9,lose,8,0,-24,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,10,lose,11,0,-37,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,11,lose,8,0,-28,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,12,lose,12,0,-22,0,0,1
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,13,lose,26,1,2,0,0,2
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,14,lose,14,0,-40,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,15,lose,8,0,-24,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,16,lose,10,0,-32,0,0,1
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,17,lose,17,0,-37,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,18,lose,7,0,-19,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,19,lose,13,0,-39,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,20,lose,18,1,2,0,0,2
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,21,lose,10,1,26,0,0,2
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,22,lose,10,0,-30,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,23,lose,23,0,-55,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,24,lose,7,0,-25,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,25,lose,6,0,-20,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,26,lose,6,0,-18,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,27,lose,5,0,-17,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,28,lose,17,0,-29,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,29,lose,18,1,2,0,0,1
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,30,lose,10,0,-22,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,31,lose,5,0,-23,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,32,lose,13,0,-27,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,33,lose,21,0,-43,0,0,2
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,34,lose,17,1,9,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,35,lose,20,0,-48,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,36,lose,11,0,-39,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,37,lose,8,0,-24,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,38,lose,15,1,9,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,39,lose,9,0,-29,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,40,lose,10,0,-30,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,41,lose,11,1,13,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,42,lose,5,0,-21,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,43,lose,5,0,-23,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,44,lose,4,0,-18,0,0,1
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,45,lose,10,0,-42,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,46,lose,21,0,-53,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,47,lose,14,0,-42,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,48,lose,14,0,-34,0,0,0
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,49,lose,20,1,6,0,0,2
+Ngẫu nhiên,Manhattan,Lan ngẫu nhiên,thổi sang phải,50,lose,22,0,-44,0,0,0
+BFS,Manhattan,Đứng yên,thổi sang phải,1,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,2,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,3,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,4,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,5,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,6,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,7,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,8,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,9,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,10,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,11,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,12,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,13,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,14,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,15,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,16,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,17,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,18,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,19,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,20,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,21,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,22,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,23,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,24,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,25,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,26,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,27,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,28,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,29,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,30,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,31,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,32,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,33,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,34,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,35,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,36,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,37,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,38,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,39,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,40,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,41,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,42,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,43,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,44,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,45,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,46,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,47,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,48,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,49,win,21,3,125,3,178,0
+BFS,Manhattan,Đứng yên,thổi sang phải,50,win,21,3,125,3,178,0
+BFS,Manhattan,Lan đều,thổi sang phải,1,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,2,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,3,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,4,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,5,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,6,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,7,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,8,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,9,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,10,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,11,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,12,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,13,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,14,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,15,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,16,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,17,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,18,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,19,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,20,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,21,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,22,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,23,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,24,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,25,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,26,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,27,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,28,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,29,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,30,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,31,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,32,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,33,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,34,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,35,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,36,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,37,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,38,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,39,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,40,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,41,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,42,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,43,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,44,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,45,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,46,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,47,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,48,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,49,win,21,3,87,3,167,2
+BFS,Manhattan,Lan đều,thổi sang phải,50,win,21,3,87,3,167,2
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,1,win,21,3,89,4,176,0
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,2,lose,13,1,15,2,108,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,3,win,21,3,93,3,162,2
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,4,lose,7,1,25,2,107,0
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,5,lose,6,1,36,2,109,2
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,6,lose,13,1,11,4,185,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,7,win,21,3,97,3,171,2
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,8,lose,7,1,27,2,105,2
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,9,lose,6,1,32,2,109,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,10,win,21,3,95,4,236,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,11,lose,4,0,-16,1,19,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,12,win,21,3,111,3,176,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,13,win,21,3,111,3,173,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,14,win,21,3,99,4,191,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,15,win,21,3,85,4,173,2
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,16,lose,12,1,16,3,139,3
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,17,win,21,3,105,4,183,0
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,18,lose,7,1,31,2,109,0
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,19,lose,13,1,11,3,158,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,20,lose,6,1,30,2,108,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,21,win,21,3,101,3,169,2
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,22,lose,10,1,20,3,154,0
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,23,win,21,3,101,3,173,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,24,lose,7,1,25,3,193,0
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,25,win,23,3,77,4,266,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,26,win,21,3,99,4,186,3
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,27,lose,5,1,33,1,19,0
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,28,win,21,3,109,3,178,0
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,29,win,21,3,101,4,212,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,30,win,21,3,109,3,175,2
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,31,lose,11,1,3,2,132,2
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,32,lose,9,1,25,3,175,0
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,33,win,21,3,113,3,172,2
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,34,win,21,3,105,3,172,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,35,lose,13,1,21,2,110,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,36,lose,13,1,5,3,135,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,37,lose,8,1,26,2,108,0
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,38,win,21,3,89,4,177,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,39,lose,9,1,21,3,170,0
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,40,lose,10,1,20,3,154,0
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,41,win,21,3,91,3,163,4
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,42,lose,15,1,1,2,130,2
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,43,lose,5,1,27,1,19,0
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,44,lose,4,0,-18,1,19,1
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,45,lose,8,1,22,2,104,2
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,46,win,21,3,101,3,174,2
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,47,lose,12,1,18,3,152,2
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,48,win,21,3,103,3,172,2
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,49,win,21,3,107,3,176,0
+BFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,50,win,21,3,111,3,172,0
+DFS,Manhattan,Đứng yên,thổi sang phải,1,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,2,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,3,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,4,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,5,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,6,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,7,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,8,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,9,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,10,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,11,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,12,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,13,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,14,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,15,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,16,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,17,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,18,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,19,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,20,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,21,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,22,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,23,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,24,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,25,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,26,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,27,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,28,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,29,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,30,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,31,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,32,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,33,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,34,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,35,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,36,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,37,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,38,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,39,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,40,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,41,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,42,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,43,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,44,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,45,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,46,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,47,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,48,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,49,win,85,3,61,3,109,1
+DFS,Manhattan,Đứng yên,thổi sang phải,50,win,85,3,61,3,109,1
+DFS,Manhattan,Lan đều,thổi sang phải,1,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,2,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,3,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,4,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,5,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,6,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,7,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,8,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,9,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,10,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,11,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,12,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,13,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,14,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,15,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,16,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,17,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,18,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,19,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,20,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,21,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,22,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,23,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,24,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,25,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,26,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,27,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,28,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,29,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,30,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,31,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,32,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,33,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,34,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,35,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,36,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,37,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,38,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,39,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,40,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,41,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,42,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,43,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,44,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,45,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,46,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,47,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,48,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,49,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan đều,thổi sang phải,50,lose,15,0,-53,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,1,lose,16,0,-48,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,2,lose,16,0,-48,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,3,lose,10,0,-32,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,4,lose,7,0,-25,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,5,lose,14,0,-34,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,6,lose,15,0,-47,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,7,lose,14,0,-38,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,8,lose,9,0,-29,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,9,lose,8,0,-24,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,10,lose,11,0,-37,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,11,lose,8,0,-28,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,12,lose,12,0,-22,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,13,lose,26,1,2,2,81,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,14,lose,14,0,-40,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,15,lose,8,0,-24,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,16,lose,10,0,-32,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,17,lose,17,0,-37,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,18,lose,7,0,-19,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,19,lose,13,0,-39,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,20,lose,13,0,-39,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,21,lose,14,0,-34,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,22,lose,10,0,-30,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,23,lose,18,0,-46,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,24,lose,7,0,-25,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,25,lose,6,0,-20,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,26,lose,6,0,-18,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,27,lose,5,0,-17,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,28,lose,17,0,-29,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,29,lose,18,0,-48,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,30,lose,10,0,-22,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,31,lose,5,0,-23,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,32,lose,9,0,-25,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,33,lose,21,0,-43,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,34,lose,20,0,-50,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,35,lose,20,0,-48,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,36,lose,11,0,-39,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,37,lose,8,0,-24,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,38,lose,15,0,-47,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,39,lose,9,0,-29,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,40,lose,10,0,-30,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,41,lose,15,0,-49,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,42,lose,5,0,-21,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,43,lose,5,0,-23,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,44,lose,4,0,-18,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,45,lose,10,0,-42,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,46,lose,21,0,-53,2,84,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,47,lose,14,0,-42,2,82,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,48,lose,14,0,-34,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,49,lose,17,0,-35,1,26,0
+DFS,Manhattan,Lan ngẫu nhiên,thổi sang phải,50,lose,22,0,-44,1,26,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,1,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,2,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,3,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,4,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,5,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,6,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,7,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,8,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,9,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,10,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,11,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,12,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,13,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,14,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,15,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,16,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,17,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,18,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,19,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,20,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,21,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,22,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,23,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,24,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,25,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,26,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,27,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,28,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,29,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,30,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,31,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,32,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,33,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,34,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,35,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,36,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,37,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,38,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,39,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,40,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,41,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,42,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,43,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,44,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,45,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,46,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,47,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,48,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,49,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Đứng yên,thổi sang phải,50,lose,100,0,-104,1,1500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,1,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,2,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,3,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,4,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,5,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,6,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,7,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,8,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,9,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,10,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,11,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,12,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,13,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,14,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,15,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,16,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,17,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,18,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,19,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,20,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,21,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,22,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,23,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,24,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,25,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,26,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,27,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,28,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,29,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,30,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,31,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,32,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,33,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,34,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,35,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,36,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,37,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,38,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,39,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,40,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,41,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,42,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,43,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,44,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,45,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,46,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,47,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,48,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,49,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan đều,thổi sang phải,50,lose,15,0,-53,3,4500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,1,lose,16,0,-48,10,15000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,2,lose,16,0,-48,8,12000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,3,lose,10,0,-32,7,10500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,4,lose,7,0,-25,5,7500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,5,lose,14,0,-34,7,10500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,6,lose,15,0,-47,10,15000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,7,lose,14,0,-38,7,10500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,8,lose,9,0,-29,5,7500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,9,lose,8,0,-24,5,7500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,10,lose,11,0,-37,7,10500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,11,lose,8,0,-28,5,7500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,12,lose,12,0,-22,3,4500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,13,lose,26,0,-48,8,12000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,14,lose,14,0,-40,9,13500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,15,lose,8,0,-24,3,4500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,16,lose,10,0,-32,7,10500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,17,lose,17,0,-37,6,9000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,18,lose,7,0,-19,4,6000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,19,lose,13,0,-39,6,9000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,20,lose,13,0,-39,7,10500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,21,lose,14,0,-34,6,9000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,22,lose,10,0,-30,7,10500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,23,lose,18,0,-46,8,12000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,24,lose,7,0,-25,5,7500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,25,lose,6,0,-20,4,6000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,26,lose,6,0,-18,4,6000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,27,lose,5,0,-17,4,6000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,28,lose,17,0,-29,4,6000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,29,lose,18,0,-48,9,13500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,30,lose,10,0,-22,4,6000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,31,lose,5,0,-23,4,6000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,32,lose,9,0,-25,4,6000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,33,lose,21,0,-43,8,12000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,34,lose,20,0,-50,9,13500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,35,lose,20,0,-48,11,16500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,36,lose,11,0,-39,6,9000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,37,lose,8,0,-24,5,7500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,38,lose,15,0,-47,9,13500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,39,lose,9,0,-29,6,9000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,40,lose,10,0,-30,6,9000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,41,lose,15,0,-49,11,16500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,42,lose,5,0,-21,5,7500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,43,lose,5,0,-23,5,7500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,44,lose,4,0,-18,3,4500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,45,lose,10,0,-42,8,12000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,46,lose,21,0,-53,10,15000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,47,lose,14,0,-42,9,13500,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,48,lose,14,0,-34,6,9000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,49,lose,17,0,-35,6,9000,0
+DFS trên cây,Manhattan,Lan ngẫu nhiên,thổi sang phải,50,lose,22,0,-44,9,13500,0
+UCS,Manhattan,Đứng yên,thổi sang phải,1,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,2,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,3,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,4,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,5,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,6,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,7,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,8,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,9,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,10,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,11,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,12,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,13,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,14,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,15,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,16,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,17,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,18,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,19,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,20,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,21,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,22,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,23,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,24,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,25,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,26,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,27,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,28,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,29,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,30,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,31,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,32,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,33,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,34,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,35,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,36,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,37,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,38,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,39,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,40,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,41,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,42,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,43,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,44,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,45,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,46,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,47,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,48,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,49,win,21,3,125,3,176,0
+UCS,Manhattan,Đứng yên,thổi sang phải,50,win,21,3,125,3,176,0
+UCS,Manhattan,Lan đều,thổi sang phải,1,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,2,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,3,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,4,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,5,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,6,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,7,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,8,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,9,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,10,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,11,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,12,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,13,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,14,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,15,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,16,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,17,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,18,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,19,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,20,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,21,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,22,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,23,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,24,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,25,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,26,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,27,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,28,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,29,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,30,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,31,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,32,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,33,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,34,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,35,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,36,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,37,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,38,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,39,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,40,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,41,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,42,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,43,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,44,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,45,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,46,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,47,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,48,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,49,win,21,3,87,3,149,0
+UCS,Manhattan,Lan đều,thổi sang phải,50,win,21,3,87,3,149,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,1,win,21,3,89,3,160,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,2,lose,13,1,15,2,102,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,3,lose,14,1,6,2,122,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,4,lose,7,1,25,2,128,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,5,win,21,3,101,3,154,2
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,6,lose,15,1,3,3,136,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,7,win,21,3,97,3,154,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,8,lose,9,1,19,2,122,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,9,lose,13,1,3,2,98,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,10,win,21,3,95,3,163,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,11,lose,4,0,-16,1,18,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,12,win,21,3,111,3,164,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,13,win,21,3,111,3,165,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,14,win,21,3,99,4,178,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,15,win,21,3,85,3,151,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,16,lose,12,1,16,2,98,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,17,win,21,3,105,4,174,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,18,lose,7,1,31,2,107,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,19,lose,13,1,11,3,148,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,20,win,21,3,89,3,148,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,21,win,21,3,101,3,164,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,22,lose,10,1,20,2,105,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,23,win,21,3,101,3,165,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,24,lose,7,1,25,2,105,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,25,win,23,3,77,3,168,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,26,win,21,3,99,3,147,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,27,lose,5,1,33,1,18,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,28,win,21,3,109,3,176,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,29,win,21,3,101,4,199,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,30,win,21,3,109,3,161,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,31,lose,11,1,3,2,127,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,32,lose,9,1,25,3,168,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,33,win,21,3,113,3,157,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,34,win,21,3,105,3,168,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,35,lose,13,1,21,2,108,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,36,lose,13,1,5,3,129,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,37,lose,8,1,26,2,106,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,38,win,21,3,89,3,148,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,39,lose,9,1,21,2,104,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,40,lose,10,1,20,2,107,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,41,win,21,3,91,3,142,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,42,lose,15,1,1,2,126,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,43,lose,5,1,27,1,18,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,44,lose,4,0,-18,1,18,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,45,lose,8,1,22,2,120,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,46,win,21,3,101,3,159,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,47,lose,12,1,18,2,98,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,48,win,23,3,95,3,183,1
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,49,win,21,3,107,3,172,0
+UCS,Manhattan,Lan ngẫu nhiên,thổi sang phải,50,win,21,3,111,3,168,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,1,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,2,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,3,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,4,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,5,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,6,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,7,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,8,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,9,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,10,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,11,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,12,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,13,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,14,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,15,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,16,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,17,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,18,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,19,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,20,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,21,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,22,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,23,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,24,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,25,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,26,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,27,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,28,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,29,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,30,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,31,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,32,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,33,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,34,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,35,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,36,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,37,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,38,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,39,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,40,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,41,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,42,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,43,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,44,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,45,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,46,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,47,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,48,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,49,win,21,3,125,3,24,0
+Greedy,Manhattan,Đứng yên,thổi sang phải,50,win,21,3,125,3,24,0
+Greedy,Manhattan,Lan đều,thổi sang phải,1,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,2,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,3,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,4,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,5,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,6,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,7,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,8,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,9,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,10,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,11,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,12,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,13,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,14,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,15,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,16,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,17,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,18,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,19,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,20,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,21,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,22,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,23,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,24,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,25,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,26,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,27,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,28,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,29,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,30,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,31,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,32,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,33,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,34,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,35,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,36,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,37,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,38,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,39,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,40,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,41,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,42,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,43,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,44,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,45,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,46,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,47,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,48,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,49,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan đều,thổi sang phải,50,win,21,3,87,3,24,2
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,1,win,21,3,89,4,27,0
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,2,lose,13,1,15,2,16,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,3,win,21,3,93,3,24,2
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,4,lose,7,1,25,2,16,0
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,5,lose,6,1,36,2,16,2
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,6,lose,13,1,11,4,27,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,7,win,21,3,97,3,24,2
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,8,lose,7,1,27,2,16,2
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,9,lose,6,1,32,2,16,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,10,win,21,3,95,4,31,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,11,lose,4,0,-16,1,6,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,12,win,21,3,111,3,24,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,13,win,21,3,111,3,24,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,14,win,21,3,99,4,29,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,15,win,21,3,85,4,27,2
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,16,lose,12,1,16,3,21,3
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,17,win,21,3,105,4,27,0
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,18,lose,7,1,31,2,16,0
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,19,lose,13,1,11,3,22,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,20,lose,6,1,30,2,16,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,21,win,21,3,101,3,24,2
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,22,lose,10,1,20,3,22,0
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,23,win,21,3,101,3,24,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,24,lose,7,1,25,3,25,0
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,25,win,23,3,77,4,37,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,26,win,21,3,99,4,28,3
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,27,lose,5,1,33,1,6,0
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,28,win,21,3,109,3,24,0
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,29,win,21,3,101,4,30,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,30,win,21,3,109,3,24,2
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,31,lose,11,1,3,2,22,2
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,32,lose,9,1,25,3,23,0
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,33,win,21,3,113,3,24,2
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,34,win,21,3,105,3,24,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,35,lose,13,1,21,2,16,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,36,lose,13,1,5,3,21,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,37,lose,8,1,26,2,16,0
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,38,win,21,3,89,4,27,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,39,lose,9,1,21,3,23,0
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,40,lose,10,1,20,3,22,0
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,41,win,21,3,91,3,24,4
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,42,lose,15,1,1,2,19,2
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,43,lose,5,1,27,1,6,0
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,44,lose,4,0,-18,1,6,1
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,45,lose,8,1,22,2,16,2
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,46,win,21,3,101,3,24,2
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,47,lose,12,1,18,3,22,2
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,48,win,21,3,103,3,24,2
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,49,win,21,3,107,3,24,0
+Greedy,Manhattan,Lan ngẫu nhiên,thổi sang phải,50,win,21,3,111,3,24,0
+A*,Manhattan,Đứng yên,thổi sang phải,1,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,2,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,3,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,4,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,5,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,6,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,7,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,8,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,9,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,10,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,11,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,12,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,13,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,14,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,15,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,16,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,17,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,18,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,19,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,20,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,21,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,22,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,23,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,24,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,25,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,26,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,27,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,28,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,29,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,30,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,31,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,32,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,33,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,34,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,35,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,36,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,37,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,38,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,39,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,40,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,41,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,42,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,43,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,44,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,45,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,46,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,47,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,48,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,49,win,21,3,125,3,38,0
+A*,Manhattan,Đứng yên,thổi sang phải,50,win,21,3,125,3,38,0
+A*,Manhattan,Lan đều,thổi sang phải,1,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,2,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,3,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,4,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,5,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,6,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,7,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,8,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,9,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,10,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,11,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,12,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,13,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,14,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,15,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,16,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,17,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,18,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,19,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,20,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,21,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,22,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,23,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,24,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,25,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,26,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,27,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,28,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,29,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,30,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,31,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,32,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,33,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,34,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,35,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,36,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,37,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,38,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,39,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,40,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,41,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,42,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,43,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,44,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,45,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,46,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,47,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,48,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,49,win,21,3,87,3,30,0
+A*,Manhattan,Lan đều,thổi sang phải,50,win,21,3,87,3,30,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,1,win,21,3,89,3,37,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,2,lose,13,1,15,2,30,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,3,lose,14,1,6,2,32,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,4,lose,7,1,25,2,42,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,5,win,21,3,101,3,30,2
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,6,lose,15,1,3,3,38,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,7,win,21,3,97,3,30,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,8,lose,9,1,19,2,32,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,9,lose,13,1,3,2,22,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,10,win,21,3,95,3,37,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,11,lose,4,0,-16,1,12,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,12,win,21,3,111,3,30,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,13,win,21,3,111,3,38,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,14,win,21,3,99,4,44,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,15,win,21,3,85,3,30,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,16,lose,12,1,16,2,22,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,17,win,21,3,105,4,41,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,18,lose,7,1,31,2,28,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,19,lose,13,1,11,3,38,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,20,win,21,3,89,3,30,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,21,win,21,3,101,3,37,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,22,lose,10,1,20,2,29,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,23,win,21,3,101,3,38,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,24,lose,7,1,25,2,29,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,25,win,23,3,77,3,40,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,26,win,21,3,99,3,30,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,27,lose,5,1,33,1,12,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,28,win,21,3,109,3,38,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,29,win,21,3,101,4,46,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,30,win,21,3,109,3,30,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,31,lose,11,1,3,2,43,2
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,32,lose,9,1,25,3,40,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,33,win,21,3,113,3,30,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,34,win,21,3,105,3,38,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,35,lose,13,1,21,2,30,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,36,lose,13,1,5,3,36,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,37,lose,8,1,26,2,29,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,38,win,21,3,89,3,30,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,39,lose,9,1,21,2,29,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,40,lose,10,1,20,2,29,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,41,win,21,3,91,3,30,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,42,lose,15,1,1,2,41,2
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,43,lose,5,1,27,1,12,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,44,lose,4,0,-18,1,12,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,45,lose,8,1,22,2,32,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,46,win,21,3,101,3,30,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,47,lose,12,1,18,2,22,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,48,win,23,3,95,3,40,1
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,49,win,21,3,107,3,38,0
+A*,Manhattan,Lan ngẫu nhiên,thổi sang phải,50,win,21,3,111,3,38,0
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,1,win,21,3,89,4,176,0
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,2,lose,13,1,15,2,108,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,3,win,21,3,93,3,162,2
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,4,lose,7,1,25,2,107,0
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,5,lose,6,1,36,2,109,2
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,6,lose,13,1,11,4,185,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,7,win,21,3,97,3,171,2
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,8,lose,7,1,27,2,105,2
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,9,lose,6,1,32,2,109,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,10,win,21,3,95,4,236,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,11,lose,4,0,-16,1,19,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,12,win,21,3,111,3,176,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,13,win,21,3,111,3,173,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,14,win,21,3,99,4,191,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,15,win,21,3,85,4,173,2
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,16,lose,12,1,16,3,139,3
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,17,win,21,3,105,4,183,0
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,18,lose,7,1,31,2,109,0
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,19,lose,13,1,11,3,158,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,20,lose,6,1,30,2,108,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,21,win,21,3,101,3,169,2
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,22,lose,10,1,20,3,154,0
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,23,win,21,3,101,3,173,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,24,lose,7,1,25,3,193,0
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,25,win,23,3,77,4,266,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,26,win,21,3,99,4,186,3
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,27,lose,5,1,33,1,19,0
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,28,win,21,3,109,3,178,0
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,29,win,21,3,101,4,212,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,30,win,21,3,109,3,175,2
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,31,lose,11,1,3,2,132,2
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,32,lose,9,1,25,3,175,0
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,33,win,21,3,113,3,172,2
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,34,win,21,3,105,3,172,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,35,lose,13,1,21,2,110,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,36,lose,13,1,5,3,135,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,37,lose,8,1,26,2,108,0
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,38,win,21,3,89,4,177,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,39,lose,9,1,21,3,170,0
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,40,lose,10,1,20,3,154,0
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,41,win,21,3,91,3,163,4
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,42,lose,15,1,1,2,130,2
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,43,lose,5,1,27,1,19,0
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,44,lose,4,0,-18,1,19,1
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,45,lose,8,1,22,2,104,2
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,46,win,21,3,101,3,174,2
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,47,lose,12,1,18,3,152,2
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,48,win,21,3,103,3,172,2
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,49,win,21,3,107,3,176,0
+Greedy,không dùng,Lan ngẫu nhiên,thổi sang phải,50,win,21,3,111,3,172,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,1,win,21,3,89,3,24,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,2,lose,13,1,15,2,16,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,3,lose,14,1,6,2,19,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,4,lose,7,1,25,2,19,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,5,win,21,3,101,3,24,2
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,6,lose,15,1,3,3,23,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,7,win,21,3,97,3,24,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,8,lose,9,1,19,2,19,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,9,lose,13,1,3,2,16,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,10,win,21,3,95,3,24,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,11,lose,4,0,-16,1,6,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,12,win,21,3,111,3,24,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,13,win,21,3,111,3,24,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,14,win,21,3,99,4,29,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,15,win,21,3,85,3,24,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,16,lose,12,1,16,2,16,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,17,win,21,3,105,4,27,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,18,lose,7,1,31,2,16,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,19,lose,13,1,11,3,22,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,20,win,21,3,89,3,24,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,21,win,21,3,101,3,24,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,22,lose,10,1,20,2,16,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,23,win,21,3,101,3,24,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,24,lose,7,1,25,2,16,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,25,win,23,3,77,3,27,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,26,win,21,3,99,3,24,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,27,lose,5,1,33,1,6,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,28,win,21,3,109,3,24,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,29,win,21,3,101,4,30,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,30,win,21,3,109,3,24,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,31,lose,11,1,3,2,23,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,32,lose,9,1,25,3,23,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,33,win,21,3,113,3,24,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,34,win,21,3,105,3,24,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,35,lose,13,1,21,2,16,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,36,lose,13,1,5,3,21,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,37,lose,8,1,26,2,16,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,38,win,21,3,89,3,24,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,39,lose,9,1,21,2,16,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,40,lose,10,1,20,2,16,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,41,win,21,3,91,3,24,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,42,lose,15,1,1,2,21,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,43,lose,5,1,27,1,6,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,44,lose,4,0,-18,1,6,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,45,lose,8,1,22,2,19,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,46,win,21,3,101,3,24,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,47,lose,12,1,18,2,16,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,48,win,23,3,95,3,27,1
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,49,win,21,3,107,3,24,0
+Greedy,né lửa,Lan ngẫu nhiên,thổi sang phải,50,win,21,3,111,3,24,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,1,win,21,3,89,3,160,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,2,lose,13,1,15,2,102,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,3,lose,14,1,6,2,122,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,4,lose,7,1,25,2,128,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,5,win,21,3,101,3,154,2
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,6,lose,15,1,3,3,136,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,7,win,21,3,97,3,154,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,8,lose,9,1,19,2,122,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,9,lose,13,1,3,2,98,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,10,win,21,3,95,3,163,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,11,lose,4,0,-16,1,18,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,12,win,21,3,111,3,164,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,13,win,21,3,111,3,165,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,14,win,21,3,99,4,178,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,15,win,21,3,85,3,151,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,16,lose,12,1,16,2,98,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,17,win,21,3,105,4,174,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,18,lose,7,1,31,2,107,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,19,lose,13,1,11,3,148,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,20,win,21,3,89,3,148,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,21,win,21,3,101,3,164,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,22,lose,10,1,20,2,105,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,23,win,21,3,101,3,165,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,24,lose,7,1,25,2,105,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,25,win,23,3,77,3,168,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,26,win,21,3,99,3,147,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,27,lose,5,1,33,1,18,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,28,win,21,3,109,3,176,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,29,win,21,3,101,4,199,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,30,win,21,3,109,3,161,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,31,lose,11,1,3,2,127,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,32,lose,9,1,25,3,168,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,33,win,21,3,113,3,157,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,34,win,21,3,105,3,168,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,35,lose,13,1,21,2,108,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,36,lose,13,1,5,3,129,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,37,lose,8,1,26,2,106,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,38,win,21,3,89,3,148,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,39,lose,9,1,21,2,104,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,40,lose,10,1,20,2,107,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,41,win,21,3,91,3,142,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,42,lose,15,1,1,2,126,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,43,lose,5,1,27,1,18,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,44,lose,4,0,-18,1,18,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,45,lose,8,1,22,2,120,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,46,win,21,3,101,3,159,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,47,lose,12,1,18,2,98,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,48,win,23,3,95,3,183,1
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,49,win,21,3,107,3,172,0
+A*,không dùng,Lan ngẫu nhiên,thổi sang phải,50,win,21,3,111,3,168,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,1,win,21,3,89,3,37,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,2,lose,13,1,15,2,30,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,3,lose,14,1,6,2,32,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,4,lose,7,1,25,2,42,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,5,win,21,3,101,3,30,2
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,6,lose,15,1,3,3,38,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,7,win,21,3,97,3,30,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,8,lose,9,1,19,2,32,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,9,lose,13,1,3,2,22,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,10,win,21,3,95,3,37,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,11,lose,4,0,-16,1,12,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,12,win,21,3,111,3,30,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,13,win,21,3,111,3,38,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,14,win,21,3,99,4,44,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,15,win,21,3,85,3,30,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,16,lose,12,1,16,2,22,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,17,win,21,3,105,4,41,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,18,lose,7,1,31,2,28,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,19,lose,13,1,11,3,38,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,20,win,21,3,89,3,30,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,21,win,21,3,101,3,37,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,22,lose,10,1,20,2,29,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,23,win,21,3,101,3,38,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,24,lose,7,1,25,2,29,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,25,win,23,3,77,3,40,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,26,win,21,3,99,3,30,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,27,lose,5,1,33,1,12,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,28,win,21,3,109,3,38,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,29,win,21,3,101,4,46,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,30,win,21,3,109,3,30,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,31,lose,11,1,3,2,38,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,32,lose,9,1,25,3,40,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,33,win,21,3,113,3,30,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,34,win,21,3,105,3,38,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,35,lose,13,1,21,2,30,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,36,lose,13,1,5,3,36,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,37,lose,8,1,26,2,29,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,38,win,21,3,89,3,30,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,39,lose,9,1,21,2,29,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,40,lose,10,1,20,2,29,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,41,win,21,3,91,3,30,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,42,lose,15,1,1,2,35,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,43,lose,5,1,27,1,12,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,44,lose,4,0,-18,1,12,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,45,lose,8,1,22,2,32,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,46,win,21,3,101,3,30,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,47,lose,12,1,18,2,22,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,48,win,23,3,95,3,40,1
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,49,win,21,3,107,3,38,0
+A*,né lửa,Lan ngẫu nhiên,thổi sang phải,50,win,21,3,111,3,38,0

@@ -47,6 +47,16 @@ def result(s: State, a: Action) -> State:
     return replace(s, turn=s.turn + 1)
 
 
+def risk(s: State, cell: Cell) -> int:
+    """Số ngọn lửa kề một ô cháy được. Đứng ở ô như vậy là liều: lửa có thể bắt sang.
+
+    Ô đường và ô sàn không cháy nên đứng đó không rủi ro.
+    """
+    if cell not in s.houses:
+        return 0
+    return sum(1 for n in neighbors(cell) if n in s.fire)
+
+
 def rescued(s: State) -> int:
     return s.total_victims - len(s.victims)
 

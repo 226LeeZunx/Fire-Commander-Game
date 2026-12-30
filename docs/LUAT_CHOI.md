@@ -15,7 +15,7 @@ Người xem không điều khiển lính: chỉ **đặt lửa**, **chọn ch�
 | `V` | Nạn nhân | Có (bước vào là cứu) | Có |
 | `S` | Lính xuất phát | Có | Không |
 
-Mỗi bản đồ có đúng một `S`. Bản đồ mẫu: `data/map01.txt`.
+Mỗi bản đồ có đúng một `S`. Bản đồ mẫu: `data/map01.txt` và `data/map02.txt`.
 
 ## 3. Trước khi chạy
 - Bấm vào một ô để đặt lửa, bấm lại để xóa.
@@ -50,6 +50,26 @@ Sàn, đường và tường không bao giờ cháy. Lính đứng trên nhà g�
 |---|---|
 | Reflex | 1) Nạn nhân kề bên thì bước tới. 2) Lửa kề bên thì phun. 3) Thường (70%) đi về phía nạn nhân gần nhất. 4) Còn lại đi bừa để khỏi kẹt |
 | Ngẫu nhiên | Chọn bừa một việc hợp lệ, dùng làm mốc so sánh |
+| BFS | Mở hết ô cách 1 bước, rồi 2 bước... Ra đường ít bước nhất nhưng không nhìn nguy hiểm |
+| DFS | Lao sâu một hướng rồi mới quay lại. Mở ít node, đường thường dài |
+| DFS trên cây | Như DFS nhưng không nhớ ô đã đi, nên hay quay lại chỗ cũ |
+| UCS | Mở node có chi phí đã đi nhỏ nhất. Ra đường rẻ nhất, chịu đi vòng tránh lửa |
+| Greedy | Chỉ nhìn heuristic. Mở rất ít node nhưng không chắc tối ưu |
+| A* | Chi phí đã đi cộng heuristic. Rẻ như UCS mà mở ít node hơn nhiều |
+
+Lính lập kế hoạch một lần rồi đi theo. Khi lửa bén vào đường đã định thì lập lại.
+
+### Chi phí một bước
+Đi một ô mất 1. Bước vào nhà gỗ đang kề lửa mất thêm 4 cho mỗi ngọn lửa kề bên.
+Chỉ UCS và A* nhìn chi phí này; BFS, DFS và Greedy thì không.
+
+### Heuristic (chỉ Greedy và A* dùng)
+
+| Heuristic | Nghĩa |
+|---|---|
+| không dùng | Luôn đoán 0. A* thành đúng UCS |
+| Manhattan | Số ô tối thiểu tới nạn nhân gần nhất, bỏ qua tường và lửa. Không đoán quá thật nên A* chắc chắn tối ưu |
+| né lửa | Manhattan cộng phạt khi đang đứng cạnh lửa. Đoán quá thật, không chắc tối ưu, đổi lại mở ít node hơn |
 
 ## 7. Phe lửa
 

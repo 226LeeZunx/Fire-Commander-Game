@@ -6,7 +6,8 @@ from ..model.state import Cell, State
 from .agents import AGENTS
 from .fire import FIRES, WINDS
 from .rng import Rng
-from .rules import is_floor, outcome, result
+from .rules import is_floor, outcome, result, risk
+from .search import HEURISTICS
 
 TURNS_PER_SECOND = [2, 5, 12]
 SEEDS = [1, 2, 3, 4, 5]
@@ -21,6 +22,7 @@ class Session:
         self.agent_index = 0
         self.fire_index = 0
         self.wind_index = 0
+        self.heuristic_index = 1
         self.speed_index = 0
         self.reset()
 
@@ -32,13 +34,18 @@ class Session:
     def wind_name(self) -> str:
         return list(WINDS)[self.wind_index]
 
+    @property
+    def heuristic_name(self) -> str:
+        return list(HEURISTICS)[self.heuristic_index]
+
     def reset(self) -> None:
         self.running = False
         self.state = self.level
-        self.agent = AGENTS[self.agent_index](Rng(self.seed))
+        self.agent = AGENTS[self.agent_index](Rng(self.seed), HEURISTICS[self.heuristic_name])
         self.fire = FIRES[self.fire_index]()
         self.fire_rng = Rng(self.seed + 1)
         self.reason = "Đặt lửa rồi bấm Chạy."
+        self.risky_steps = 0
 
     def next_agent(self) -> None:
         self.agent_index = (self.agent_index + 1) % len(AGENTS)
@@ -50,6 +57,10 @@ class Session:
 
     def next_wind(self) -> None:
         self.wind_index = (self.wind_index + 1) % len(WINDS)
+        self.reset()
+
+    def next_heuristic(self) -> None:
+        self.heuristic_index = (self.heuristic_index + 1) % len(HEURISTICS)
         self.reset()
 
     def next_seed(self) -> None:
@@ -82,6 +93,7 @@ class Session:
             return False
         action, self.reason = self.agent.act(self.state)
         self.state = result(self.state, action)
+        self.risky_steps += 1 if risk(self.state, self.state.firefighter) else 0
         if outcome(self.state) == "playing":
             self.state = self.fire.step(self.state, self.fire_rng, WINDS[self.wind_name])
         if outcome(self.state) != "playing":
