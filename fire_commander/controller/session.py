@@ -4,13 +4,15 @@ from dataclasses import replace
 
 from ..model.state import Cell, State
 from .agents import AGENTS
+from .choice import Choice
 from .fire import FIRES, WINDS
+from .local_search import METHODS, Breaks, plan_breaks
 from .rng import Rng
 from .rules import is_floor, outcome, result, risk
 from .search import HEURISTICS
 
 TURNS_PER_SECOND = [2, 5, 12]
-SEEDS = [1, 2, 3, 4, 5]
+SEED_COUNT = 5
 
 
 class Session:
@@ -18,57 +20,72 @@ class Session:
 
     def __init__(self, level: State, seed: int = 1) -> None:
         self.level = level
+        self.state = level
         self.seed = seed
-        self.agent_index = 0
-        self.fire_index = 0
-        self.wind_index = 0
-        self.heuristic_index = 1
-        self.speed_index = 0
+        self.agents = Choice({a.name: a for a in AGENTS})
+        self.heuristics = Choice(HEURISTICS, start="Manhattan")
+        self.fires = Choice({f.name: f for f in FIRES})
+        self.winds = Choice(WINDS)
+        self.breaks = Choice(METHODS)
+        self.speeds = Choice({f"{n} lượt/giây": n for n in TURNS_PER_SECOND})
+        self.cached: tuple = ()
+        self.break_plan = Breaks()
         self.reset()
 
     @property
     def speed(self) -> int:
-        return TURNS_PER_SECOND[self.speed_index]
+        return self.speeds.value
 
-    @property
-    def wind_name(self) -> str:
-        return list(WINDS)[self.wind_index]
-
-    @property
-    def heuristic_name(self) -> str:
-        return list(HEURISTICS)[self.heuristic_index]
-
-    def reset(self) -> None:
+    def reset(self, note: str = "") -> None:
+        """Về đầu ván, giữ nguyên lửa đã đặt và các lựa chọn."""
+        was_playing = self.state.turn > 0
         self.running = False
         self.state = self.level
-        self.agent = AGENTS[self.agent_index](Rng(self.seed), HEURISTICS[self.heuristic_name])
-        self.fire = FIRES[self.fire_index]()
+        self.agent = self.agents.value(Rng(self.seed), self.heuristics.value)
+        self.fire = self.fires.value()
         self.fire_rng = Rng(self.seed + 1)
-        self.reason = "Đặt lửa rồi bấm Chạy."
         self.risky_steps = 0
+        self.state = replace(self.level, firebreaks=self.choose_breaks())
+        if note and was_playing:
+            note += " Ván chạy lại từ đầu."
+        self.reason = note or "Đặt lửa rồi bấm Chạy."
+
+    def choose_breaks(self) -> frozenset:
+        """Tìm chỗ dỡ nhà. Tốn vài trăm mili giây nên nhớ lại, chỉ tính khi đầu vào đổi."""
+        key = (self.level.fire, self.breaks.name, self.winds.name, self.seed)
+        if key != self.cached:
+            self.cached = key
+            self.break_plan = plan_breaks(
+                self.breaks.value, self.level, self.winds.value, self.seed
+            )
+        return self.break_plan.cells
+
+    def switch(self, choice: Choice, label: str) -> None:
+        """Đổi một lựa chọn rồi chạy lại ván, vì đổi giữa chừng thì không so sánh được."""
+        choice.next()
+        self.reset(f"Đã đổi {label} thành {choice.name}.")
 
     def next_agent(self) -> None:
-        self.agent_index = (self.agent_index + 1) % len(AGENTS)
-        self.reset()
-
-    def next_fire(self) -> None:
-        self.fire_index = (self.fire_index + 1) % len(FIRES)
-        self.reset()
-
-    def next_wind(self) -> None:
-        self.wind_index = (self.wind_index + 1) % len(WINDS)
-        self.reset()
+        self.switch(self.agents, "phe lính")
 
     def next_heuristic(self) -> None:
-        self.heuristic_index = (self.heuristic_index + 1) % len(HEURISTICS)
-        self.reset()
+        self.switch(self.heuristics, "heuristic")
+
+    def next_fire(self) -> None:
+        self.switch(self.fires, "phe lửa")
+
+    def next_wind(self) -> None:
+        self.switch(self.winds, "gió")
+
+    def next_breaks(self) -> None:
+        self.switch(self.breaks, "cách chọn hầm chắn lửa")
 
     def next_seed(self) -> None:
-        self.seed = SEEDS[(SEEDS.index(self.seed) + 1) % len(SEEDS)]
-        self.reset()
+        self.seed = self.seed % SEED_COUNT + 1
+        self.reset(f"Đã đổi seed thành {self.seed}.")
 
     def next_speed(self) -> None:
-        self.speed_index = (self.speed_index + 1) % len(TURNS_PER_SECOND)
+        self.speeds.next()
 
     def toggle_fire(self, cell: Cell) -> bool:
         """Đặt hoặc xóa lửa. Chỉ được làm trước lượt đầu tiên."""
@@ -82,7 +99,7 @@ class Session:
 
     def clear_fire(self) -> None:
         self.level = replace(self.level, fire=frozenset())
-        self.reset()
+        self.reset("Đã xóa hết lửa.")
 
     def toggle_run(self) -> None:
         self.running = not self.running and outcome(self.state) == "playing"
@@ -93,9 +110,10 @@ class Session:
             return False
         action, self.reason = self.agent.act(self.state)
         self.state = result(self.state, action)
-        self.risky_steps += 1 if risk(self.state, self.state.firefighter) else 0
+        if action.kind == "move" and risk(self.state, self.state.firefighter):
+            self.risky_steps += 1
         if outcome(self.state) == "playing":
-            self.state = self.fire.step(self.state, self.fire_rng, WINDS[self.wind_name])
+            self.state = self.fire.step(self.state, self.fire_rng, self.winds.value)
         if outcome(self.state) != "playing":
             self.running = False
         return True

@@ -47,12 +47,16 @@ def result(s: State, a: Action) -> State:
     return replace(s, turn=s.turn + 1)
 
 
-def risk(s: State, cell: Cell) -> int:
-    """Số ngọn lửa kề một ô cháy được. Đứng ở ô như vậy là liều: lửa có thể bắt sang.
+def flammable(s: State, cell: Cell) -> bool:
+    """Nhà gỗ và ô có nạn nhân thì cháy được. Đường, tường và hầm chắn lửa thì không."""
+    if cell in s.firebreaks:
+        return False
+    return cell in s.houses or cell in s.victims
 
-    Ô đường và ô sàn không cháy nên đứng đó không rủi ro.
-    """
-    if cell not in s.houses:
+
+def risk(s: State, cell: Cell) -> int:
+    """Số ngọn lửa kề một ô cháy được. Đứng ở ô như vậy là liều: lửa có thể bắt sang."""
+    if not flammable(s, cell):
         return 0
     return sum(1 for n in neighbors(cell) if n in s.fire)
 

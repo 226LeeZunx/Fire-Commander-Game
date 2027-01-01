@@ -11,6 +11,7 @@ Người xem không điều khiển lính: chỉ **đặt lửa**, **chọn ch�
 | `#` | Tường | Không | Không |
 | `.` | Sàn, đường | Có | Không |
 | `W` | Nhà gỗ | Có | Có |
+| nâu xám | Nhà đã dỡ làm hầm chắn lửa | Có | Không |
 | `F` | Lửa | Không (phải phun tắt trước) | đang cháy |
 | `V` | Nạn nhân | Có (bước vào là cứu) | Có |
 | `S` | Lính xuất phát | Có | Không |
@@ -37,7 +38,7 @@ Phun nước không giới hạn.
 
 ### 4.2 Lửa lan
 Một ô bắt lửa được nếu nó kề một ô đang cháy **và** nó là nhà gỗ hoặc đang có nạn nhân.
-Sàn, đường và tường không bao giờ cháy. Lính đứng trên nhà gỗ thì có thể bị lửa bắt.
+Sàn, đường, tường và nhà đã dỡ không bao giờ cháy. Lính đứng trên nhà gỗ thì có thể bị lửa bắt.
 
 ## 5. Kết thúc và điểm
 - **Thắng:** cứu hết nạn nhân.
@@ -81,10 +82,25 @@ Chỉ UCS và A* nhìn chi phí này; BFS, DFS và Greedy thì không.
 
 Dự kiến ngày 5: thêm chế độ **lửa thông minh**, chọn hướng lan xấu nhất cho lính.
 
-## 8. Gió
+## 8. Hầm chắn lửa
+Trước khi ván bắt đầu, đội được dỡ 4 căn nhà thành khoảng trống để chặn lửa.
+Người xem chọn cách tìm chỗ dỡ:
+
+| Cách | Nghĩa |
+|---|---|
+| không dỡ nhà | Giữ nguyên bản đồ |
+| Đặt ngẫu nhiên | Bốc bừa 4 căn, làm mốc so sánh |
+| Hill-climbing | Leo đồi, có nhảy sang chỗ khác khi kẹt |
+| Local beam | Giữ cùng lúc 3 phương án tốt nhất |
+| Simulated annealing | Lúc còn nóng thì chịu cả nước xấu để thoát đỉnh địa phương |
+
+Cả bốn cách dùng đúng 80 lần chấm điểm. Chấm điểm bằng cách thả lửa cháy tự do
+40 lượt, 6 lần, rồi lấy trung bình `số ô cháy + 50 × số nạn nhân bị lửa bắt`.
+
+## 9. Gió
 Một hướng cố định: không gió, lên, xuống, trái hoặc phải.
 Ô nằm xuôi gió so với ô đang cháy thì dễ bắt lửa hơn, ô ngược gió thì khó hơn.
 
-## 9. Seed
+## 10. Seed
 Mọi may rủi đi qua một bộ sinh số ngẫu nhiên có seed. Cùng seed, cùng chế độ, cùng vị trí lửa
 thì ván chạy lại giống hệt. Đổi seed để xem một ván khác.

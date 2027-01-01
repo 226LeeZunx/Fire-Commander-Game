@@ -48,26 +48,31 @@ classDiagram
         +state: State
         +agent
         +fire
+        +break_plan: Breaks
         +reason: str
         +running: bool
         +seed: int
-        +wind_name: str
-        +heuristic_name: str
         +risky_steps: int
+        +agents, heuristics, fires, winds, breaks, speeds: Choice
+        +switch(choice, label)
+        +next_agent() next_heuristic() next_fire()
+        +next_wind() next_breaks() next_seed() next_speed()
         +toggle_fire(cell)
         +clear_fire()
-        +next_agent()
-        +next_heuristic()
-        +next_fire()
-        +next_wind()
-        +next_seed()
-        +next_speed()
         +toggle_run()
         +step()
         +step_once()
         +tick()
         +play()
-        +reset()
+        +reset(note)
+    }
+    class Choice {
+        +options: dict
+        +index: int
+        +name: str
+        +value
+        +next()
+        +pick(name)
     }
     class rules {
         <<module>>
@@ -77,6 +82,7 @@ classDiagram
         +legal_actions(state)
         +result(state, action)
         +risk(state, cell)
+        +flammable(state, cell)
         +rescued(state)
         +outcome(state)
         +score(state)
@@ -106,6 +112,7 @@ classDiagram
     class Action
 
     Session o-- State
+    Session *-- Choice : 6 ô lựa chọn
     Session --> Agent : hỏi nước đi
     Session --> StaticFire : cho lửa lan
     Session --> SteadyFire
@@ -237,6 +244,47 @@ classDiagram
 
 Khác biệt duy nhất giữa sáu thuật toán là chúng đưa cho `search` loại hàng chờ nào.
 
+## Controller: tìm kiếm cục bộ (chương 4)
+
+```mermaid
+classDiagram
+    direction LR
+
+    class Scorer {
+        +level: State
+        +best: float
+        +history: List~float~
+        +spent: bool
+        +__call__(cells) float
+    }
+    class Breaks {
+        <<frozen>>
+        +cells: Set~Cell~
+        +value: float
+        +history: Tuple~float~
+    }
+    class local_search {
+        <<function>>
+        +candidates(level) List~Cell~
+        +damage(level, cells, wind, rng) float
+        +neighbours(cells, pool, rng, count)
+        +random_search(score, pool, rng)
+        +hill_climbing(score, pool, rng)
+        +local_beam(score, pool, rng)
+        +simulated_annealing(score, pool, rng)
+        +plan_breaks(method, level, wind, seed) Breaks
+    }
+    class RandomFire
+    class State
+
+    local_search ..> Scorer : chấm điểm
+    local_search ..> Breaks : trả về
+    Scorer ..> RandomFire : thả lửa cháy tự do
+    Scorer ..> State
+```
+
+Bốn thuật toán dùng chung một `Scorer`, nên được đúng bằng nhau số lần chấm điểm.
+
 ## View: hiển thị
 
 ```mermaid
@@ -244,21 +292,34 @@ classDiagram
     direction LR
     class App {
         +session: Session
+        +painter: Painter
         +buttons
         +press(name)
         +click(pos)
-        +draw()
+        +handle(event)
         +run()
     }
+    class Painter {
+        +draw()
+        +draw_cell(state, cell)
+        +draw_plan()
+        +draw_convergence()
+        +draw_buttons()
+        +draw_notes(state)
+        +write(text, y)
+    }
     class Session
-    App --> Session : gọi và đọc
+    App *-- Painter
+    App --> Session : bấm nút
+    Painter --> Session : chỉ đọc
 ```
+
+App nhận chuột và bàn phím, Painter chỉ vẽ. Không lớp nào sửa state.
 
 ## Sẽ thêm (đều thuộc controller, trừ phần vẽ)
 
 | Ngày | Thêm |
 |---|---|
-| 4 | Hill-climbing, Local beam, Simulated annealing |
 | 5 | Minimax, Alpha-Beta, Expectimax |
 | 6 | CSP và các bộ giải, online search |
 | 7 | AICommander |

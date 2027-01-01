@@ -154,9 +154,10 @@ def search(problem: Problem, frontier, remember: bool = True, depth_limit: int |
             continue
         for child in problem.successors(node):
             plan.generated += 1
-            if remember and child.state in seen:
-                continue
-            seen.add(child.state)
+            if remember:
+                if child.state in seen:
+                    continue
+                seen.add(child.state)
             frontier.push(child)
 
     plan.milliseconds = (time.perf_counter() - started) * 1000

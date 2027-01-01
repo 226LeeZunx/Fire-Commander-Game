@@ -10,6 +10,7 @@ class State:
     """Bất biến và hashable, để thuật toán thử nước đi mà không làm hỏng game thật.
 
     victims chỉ gồm nạn nhân chưa được cứu.
+    firebreaks là những căn nhà đã dỡ đi, đi qua được nhưng không cháy được.
     turn không được tính khi so sánh hai State.
     """
 
@@ -21,5 +22,6 @@ class State:
     victims: frozenset[Cell]
     fire: frozenset[Cell]
     total_victims: int
+    firebreaks: frozenset[Cell] = frozenset()
     max_turns: int = 100
     turn: int = field(default=0, compare=False)

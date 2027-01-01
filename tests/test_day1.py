@@ -70,7 +70,8 @@ def test_search_problem():
 
 def test_buttons_and_mouse(monkeypatch):
     monkeypatch.setenv("SDL_VIDEODRIVER", "dummy")
-    from fire_commander.view.app import CELL, App
+    from fire_commander.view.app import App
+    from fire_commander.view.painter import CELL
 
     app = App(Session(load_map(MAP01)))
     app.click((3 * CELL + 1, CELL + 1))

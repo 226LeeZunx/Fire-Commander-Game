@@ -12,3 +12,7 @@ class Rng:
 
     def choice(self, items):
         return self._random.choice(items)
+
+    def sample(self, items, count: int) -> list:
+        """Bốc count phần tử khác nhau."""
+        return self._random.sample(list(items), count)

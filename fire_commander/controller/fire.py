@@ -1,14 +1,15 @@
 """Phe lửa: mỗi lượt quyết định những ô nào bắt lửa.
 
-Ô cháy được là nhà gỗ hoặc ô đang có nạn nhân. Lính đứng trên nhà gỗ cũng có
-thể bị lửa bắt. Lửa chạm người là thua, luật này nằm ở rules.outcome.
+Ô cháy được là nhà gỗ hoặc ô đang có nạn nhân, trừ ô đã dỡ làm hầm chắn lửa.
+Lính đứng trên nhà gỗ cũng có thể bị lửa bắt. Lửa chạm người là thua, luật đó
+nằm ở rules.outcome.
 """
 
 from dataclasses import replace
 
 from ..model.state import Cell, State
 from .rng import Rng
-from .rules import neighbors
+from .rules import flammable, neighbors
 
 WINDS = {
     "không gió": None,
@@ -23,7 +24,7 @@ CHANCE = {"xuôi gió": 0.18, "ngang gió": 0.08, "ngược gió": 0.02}
 
 
 def burnable(s: State, cell: Cell) -> bool:
-    return cell not in s.fire and (cell in s.houses or cell in s.victims)
+    return cell not in s.fire and flammable(s, cell)
 
 
 def pairs(s: State) -> list[tuple[Cell, Cell]]:

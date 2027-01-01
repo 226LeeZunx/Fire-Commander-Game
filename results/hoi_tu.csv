@@ -1,0 +1,321 @@
+method,step,best
+Đặt ngẫu nhiên,1,96.02
+Đặt ngẫu nhiên,2,91.95
+Đặt ngẫu nhiên,3,83.05
+Đặt ngẫu nhiên,4,83.05
+Đặt ngẫu nhiên,5,74.0
+Đặt ngẫu nhiên,6,73.75
+Đặt ngẫu nhiên,7,73.62
+Đặt ngẫu nhiên,8,69.32
+Đặt ngẫu nhiên,9,69.32
+Đặt ngẫu nhiên,10,69.32
+Đặt ngẫu nhiên,11,69.28
+Đặt ngẫu nhiên,12,69.28
+Đặt ngẫu nhiên,13,65.07
+Đặt ngẫu nhiên,14,63.7
+Đặt ngẫu nhiên,15,63.38
+Đặt ngẫu nhiên,16,62.47
+Đặt ngẫu nhiên,17,62.47
+Đặt ngẫu nhiên,18,62.47
+Đặt ngẫu nhiên,19,58.48
+Đặt ngẫu nhiên,20,58.48
+Đặt ngẫu nhiên,21,58.48
+Đặt ngẫu nhiên,22,58.38
+Đặt ngẫu nhiên,23,54.15
+Đặt ngẫu nhiên,24,54.15
+Đặt ngẫu nhiên,25,54.15
+Đặt ngẫu nhiên,26,54.15
+Đặt ngẫu nhiên,27,54.15
+Đặt ngẫu nhiên,28,54.15
+Đặt ngẫu nhiên,29,54.05
+Đặt ngẫu nhiên,30,54.05
+Đặt ngẫu nhiên,31,54.05
+Đặt ngẫu nhiên,32,54.05
+Đặt ngẫu nhiên,33,54.05
+Đặt ngẫu nhiên,34,54.0
+Đặt ngẫu nhiên,35,54.0
+Đặt ngẫu nhiên,36,54.0
+Đặt ngẫu nhiên,37,54.0
+Đặt ngẫu nhiên,38,53.08
+Đặt ngẫu nhiên,39,53.08
+Đặt ngẫu nhiên,40,52.98
+Đặt ngẫu nhiên,41,52.98
+Đặt ngẫu nhiên,42,49.22
+Đặt ngẫu nhiên,43,49.22
+Đặt ngẫu nhiên,44,49.22
+Đặt ngẫu nhiên,45,49.22
+Đặt ngẫu nhiên,46,49.22
+Đặt ngẫu nhiên,47,48.9
+Đặt ngẫu nhiên,48,48.9
+Đặt ngẫu nhiên,49,48.9
+Đặt ngẫu nhiên,50,48.9
+Đặt ngẫu nhiên,51,48.9
+Đặt ngẫu nhiên,52,48.9
+Đặt ngẫu nhiên,53,48.9
+Đặt ngẫu nhiên,54,48.9
+Đặt ngẫu nhiên,55,48.9
+Đặt ngẫu nhiên,56,48.9
+Đặt ngẫu nhiên,57,48.9
+Đặt ngẫu nhiên,58,48.77
+Đặt ngẫu nhiên,59,48.77
+Đặt ngẫu nhiên,60,48.77
+Đặt ngẫu nhiên,61,48.77
+Đặt ngẫu nhiên,62,48.77
+Đặt ngẫu nhiên,63,48.77
+Đặt ngẫu nhiên,64,48.77
+Đặt ngẫu nhiên,65,47.48
+Đặt ngẫu nhiên,66,47.48
+Đặt ngẫu nhiên,67,47.48
+Đặt ngẫu nhiên,68,47.48
+Đặt ngẫu nhiên,69,47.48
+Đặt ngẫu nhiên,70,47.48
+Đặt ngẫu nhiên,71,47.48
+Đặt ngẫu nhiên,72,47.48
+Đặt ngẫu nhiên,73,47.48
+Đặt ngẫu nhiên,74,47.48
+Đặt ngẫu nhiên,75,47.48
+Đặt ngẫu nhiên,76,47.48
+Đặt ngẫu nhiên,77,47.48
+Đặt ngẫu nhiên,78,47.48
+Đặt ngẫu nhiên,79,47.48
+Đặt ngẫu nhiên,80,47.47
+Hill-climbing,1,96.02
+Hill-climbing,2,93.85
+Hill-climbing,3,91.03
+Hill-climbing,4,91.03
+Hill-climbing,5,90.0
+Hill-climbing,6,84.07
+Hill-climbing,7,83.55
+Hill-climbing,8,83.55
+Hill-climbing,9,83.55
+Hill-climbing,10,79.58
+Hill-climbing,11,78.18
+Hill-climbing,12,72.62
+Hill-climbing,13,68.53
+Hill-climbing,14,68.53
+Hill-climbing,15,68.05
+Hill-climbing,16,67.77
+Hill-climbing,17,64.15
+Hill-climbing,18,59.97
+Hill-climbing,19,58.85
+Hill-climbing,20,58.13
+Hill-climbing,21,58.13
+Hill-climbing,22,58.13
+Hill-climbing,23,57.8
+Hill-climbing,24,53.9
+Hill-climbing,25,53.9
+Hill-climbing,26,53.08
+Hill-climbing,27,53.08
+Hill-climbing,28,53.08
+Hill-climbing,29,53.08
+Hill-climbing,30,53.08
+Hill-climbing,31,53.03
+Hill-climbing,32,53.02
+Hill-climbing,33,53.02
+Hill-climbing,34,53.02
+Hill-climbing,35,53.02
+Hill-climbing,36,53.02
+Hill-climbing,37,52.3
+Hill-climbing,38,52.22
+Hill-climbing,39,47.38
+Hill-climbing,40,47.38
+Hill-climbing,41,47.38
+Hill-climbing,42,47.38
+Hill-climbing,43,46.67
+Hill-climbing,44,46.67
+Hill-climbing,45,46.67
+Hill-climbing,46,46.45
+Hill-climbing,47,46.45
+Hill-climbing,48,46.45
+Hill-climbing,49,44.82
+Hill-climbing,50,44.82
+Hill-climbing,51,44.82
+Hill-climbing,52,43.08
+Hill-climbing,53,42.05
+Hill-climbing,54,42.05
+Hill-climbing,55,42.02
+Hill-climbing,56,42.02
+Hill-climbing,57,41.93
+Hill-climbing,58,41.93
+Hill-climbing,59,41.93
+Hill-climbing,60,41.93
+Hill-climbing,61,40.0
+Hill-climbing,62,39.98
+Hill-climbing,63,39.98
+Hill-climbing,64,39.98
+Hill-climbing,65,39.92
+Hill-climbing,66,39.82
+Hill-climbing,67,39.7
+Hill-climbing,68,39.7
+Hill-climbing,69,39.7
+Hill-climbing,70,39.7
+Hill-climbing,71,39.7
+Hill-climbing,72,39.7
+Hill-climbing,73,39.7
+Hill-climbing,74,39.7
+Hill-climbing,75,39.7
+Hill-climbing,76,39.7
+Hill-climbing,77,38.12
+Hill-climbing,78,38.12
+Hill-climbing,79,38.12
+Hill-climbing,80,38.12
+Local beam,1,96.02
+Local beam,2,91.95
+Local beam,3,83.05
+Local beam,4,81.18
+Local beam,5,81.13
+Local beam,6,81.13
+Local beam,7,78.48
+Local beam,8,78.48
+Local beam,9,78.45
+Local beam,10,74.08
+Local beam,11,73.93
+Local beam,12,73.92
+Local beam,13,73.92
+Local beam,14,69.98
+Local beam,15,69.03
+Local beam,16,69.03
+Local beam,17,69.03
+Local beam,18,68.17
+Local beam,19,67.12
+Local beam,20,67.02
+Local beam,21,62.77
+Local beam,22,61.85
+Local beam,23,60.17
+Local beam,24,60.15
+Local beam,25,60.02
+Local beam,26,57.32
+Local beam,27,57.23
+Local beam,28,57.23
+Local beam,29,55.48
+Local beam,30,53.45
+Local beam,31,53.18
+Local beam,32,53.18
+Local beam,33,53.18
+Local beam,34,52.23
+Local beam,35,51.98
+Local beam,36,46.88
+Local beam,37,46.88
+Local beam,38,43.88
+Local beam,39,43.88
+Local beam,40,43.88
+Local beam,41,43.88
+Local beam,42,43.88
+Local beam,43,43.88
+Local beam,44,43.88
+Local beam,45,42.2
+Local beam,46,41.52
+Local beam,47,40.35
+Local beam,48,40.35
+Local beam,49,40.35
+Local beam,50,40.35
+Local beam,51,40.35
+Local beam,52,37.53
+Local beam,53,36.0
+Local beam,54,35.82
+Local beam,55,35.82
+Local beam,56,35.82
+Local beam,57,35.82
+Local beam,58,35.82
+Local beam,59,35.82
+Local beam,60,32.65
+Local beam,61,30.02
+Local beam,62,30.02
+Local beam,63,30.02
+Local beam,64,30.02
+Local beam,65,25.88
+Local beam,66,25.88
+Local beam,67,25.88
+Local beam,68,25.88
+Local beam,69,25.87
+Local beam,70,25.87
+Local beam,71,22.47
+Local beam,72,19.7
+Local beam,73,19.7
+Local beam,74,18.57
+Local beam,75,18.57
+Local beam,76,18.57
+Local beam,77,18.57
+Local beam,78,18.57
+Local beam,79,18.57
+Local beam,80,18.5
+Simulated annealing,1,96.02
+Simulated annealing,2,91.45
+Simulated annealing,3,91.45
+Simulated annealing,4,91.2
+Simulated annealing,5,88.8
+Simulated annealing,6,88.63
+Simulated annealing,7,84.88
+Simulated annealing,8,79.72
+Simulated annealing,9,79.35
+Simulated annealing,10,79.35
+Simulated annealing,11,79.35
+Simulated annealing,12,79.08
+Simulated annealing,13,78.18
+Simulated annealing,14,74.75
+Simulated annealing,15,64.95
+Simulated annealing,16,60.27
+Simulated annealing,17,59.5
+Simulated annealing,18,55.63
+Simulated annealing,19,54.57
+Simulated annealing,20,53.9
+Simulated annealing,21,53.9
+Simulated annealing,22,53.9
+Simulated annealing,23,50.87
+Simulated annealing,24,50.87
+Simulated annealing,25,47.52
+Simulated annealing,26,43.52
+Simulated annealing,27,41.13
+Simulated annealing,28,40.27
+Simulated annealing,29,40.12
+Simulated annealing,30,40.0
+Simulated annealing,31,39.5
+Simulated annealing,32,38.47
+Simulated annealing,33,38.25
+Simulated annealing,34,38.25
+Simulated annealing,35,38.25
+Simulated annealing,36,38.25
+Simulated annealing,37,38.25
+Simulated annealing,38,38.25
+Simulated annealing,39,38.25
+Simulated annealing,40,38.25
+Simulated annealing,41,37.82
+Simulated annealing,42,36.92
+Simulated annealing,43,33.73
+Simulated annealing,44,32.8
+Simulated annealing,45,32.8
+Simulated annealing,46,32.8
+Simulated annealing,47,32.7
+Simulated annealing,48,32.7
+Simulated annealing,49,32.68
+Simulated annealing,50,32.68
+Simulated annealing,51,32.68
+Simulated annealing,52,32.48
+Simulated annealing,53,32.42
+Simulated annealing,54,32.38
+Simulated annealing,55,32.38
+Simulated annealing,56,32.38
+Simulated annealing,57,31.52
+Simulated annealing,58,31.52
+Simulated annealing,59,31.52
+Simulated annealing,60,31.52
+Simulated annealing,61,29.27
+Simulated annealing,62,29.12
+Simulated annealing,63,29.12
+Simulated annealing,64,28.92
+Simulated annealing,65,27.53
+Simulated annealing,66,24.68
+Simulated annealing,67,24.68
+Simulated annealing,68,19.8
+Simulated annealing,69,19.8
+Simulated annealing,70,19.78
+Simulated annealing,71,19.78
+Simulated annealing,72,19.78
+Simulated annealing,73,19.63
+Simulated annealing,74,18.8
+Simulated annealing,75,17.63
+Simulated annealing,76,17.63
+Simulated annealing,77,17.52
+Simulated annealing,78,17.52
+Simulated annealing,79,17.52
+Simulated annealing,80,17.52

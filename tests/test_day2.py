@@ -19,11 +19,11 @@ from fire_commander.controller.session import Session
 MAP01 = Path(__file__).resolve().parents[1] / "data" / "map01.txt"
 
 
-def play(fire_index=0, wind="không gió", seed=1, agent_index=0):
+def play(fire="Đứng yên", wind="không gió", seed=1, agent="Reflex"):
     session = Session(load_map(MAP01), seed)
-    session.fire_index = fire_index
-    session.wind_index = list(WINDS).index(wind)
-    session.agent_index = agent_index
+    session.fires.pick(fire)
+    session.winds.pick(wind)
+    session.agents.pick(agent)
     session.reset()
     return session
 
@@ -74,33 +74,34 @@ def test_fire_reaching_victim_loses():
     assert outcome(after) == "lose"
 
 
-@pytest.mark.parametrize("fire_index", range(len(FIRES)))
-def test_same_seed_same_game(fire_index):
-    first = play(fire_index, "thổi sang phải", seed=3).play()
-    again = play(fire_index, "thổi sang phải", seed=3).play()
+@pytest.mark.parametrize("fire", [f.name for f in FIRES])
+def test_same_seed_same_game(fire):
+    first = play(fire, "thổi sang phải", seed=3).play()
+    again = play(fire, "thổi sang phải", seed=3).play()
     assert (first.turn, first.fire, first.victims) == (again.turn, again.fire, again.victims)
 
 
 def test_different_seeds_give_different_games():
-    assert len({play(2, "thổi sang phải", seed).play().turn for seed in range(1, 20)}) > 1
+    turns = {play("Lan ngẫu nhiên", "thổi sang phải", seed).play().turn for seed in range(1, 20)}
+    assert len(turns) > 1
 
 
-@pytest.mark.parametrize("fire_index", range(len(FIRES)))
-def test_headless_game_always_ends(fire_index):
-    s = play(fire_index, "thổi sang phải", seed=5).play()
+@pytest.mark.parametrize("fire", [f.name for f in FIRES])
+def test_headless_game_always_ends(fire):
+    s = play(fire, "thổi sang phải", seed=5).play()
     assert outcome(s) in ("win", "lose") and s.turn <= s.max_turns
 
 
-def wins(agent_index, fire_index, wind="thổi sang phải"):
+def wins(agent, fire, wind="thổi sang phải"):
     return sum(
-        outcome(play(fire_index, wind, seed, agent_index).play()) == "win"
-        for seed in range(1, 31)
+        outcome(play(fire, wind, seed, agent).play()) == "win" for seed in range(1, 31)
     )
 
 
 def test_reflex_beats_random_agent():
-    assert wins(0, 0) > wins(1, 0)
+    assert wins("Reflex", "Đứng yên") > wins("Ngẫu nhiên", "Đứng yên")
 
 
 def test_spreading_fire_is_harder_than_static():
-    assert wins(0, 0) >= wins(0, 1) and wins(0, 0) >= wins(0, 2)
+    easy = wins("Reflex", "Đứng yên")
+    assert easy >= wins("Reflex", "Lan đều") and easy >= wins("Reflex", "Lan ngẫu nhiên")

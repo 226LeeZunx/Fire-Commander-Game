@@ -130,19 +130,19 @@ def test_agent_does_not_search_again_while_nothing_changed():
 
 def test_agent_records_nodes_and_plans():
     session = Session(load_map(MAP01), 1)
-    session.agent_index = AGENTS.index(AStarAgent)
+    session.agents.pick(AStarAgent.name)
     session.reset()
     session.play()
     assert session.agent.replans >= 1 and session.agent.total_expanded > 0
 
 
-def wins(agent_class, fire_index=2, seeds=20):
+def wins(agent_class, fire="Lan ngẫu nhiên", seeds=20):
     won = 0
     for seed in range(1, seeds + 1):
         session = Session(load_map(MAP01), seed)
-        session.agent_index = AGENTS.index(agent_class)
-        session.fire_index = fire_index
-        session.wind_index = list(WINDS).index("thổi sang phải")
+        session.agents.pick(agent_class.name)
+        session.fires.pick(fire)
+        session.winds.pick("thổi sang phải")
         session.reset()
         won += outcome(session.play()) == "win"
     return won
@@ -159,8 +159,8 @@ def test_tree_search_agent_is_the_weakest():
 
 def test_every_agent_can_be_selected():
     session = Session(load_map(MAP01), 1)
-    for index in range(len(AGENTS)):
-        session.agent_index = index
+    for agent in AGENTS:
+        session.agents.pick(agent.name)
         session.reset()
         assert session.agent.name and session.agent.idea
         assert session.step()
@@ -168,11 +168,11 @@ def test_every_agent_can_be_selected():
 
 def test_search_agents_use_the_chosen_heuristic():
     session = Session(load_map(MAP01), 1)
-    session.agent_index = AGENTS.index(GreedyAgent)
+    session.agents.pick(GreedyAgent.name)
     names = []
     for _ in range(3):
         session.reset()
-        names.append(session.heuristic_name)
+        names.append(session.heuristics.name)
         assert session.agent.heuristic is not None
         session.next_heuristic()
     assert len(set(names)) == 3
@@ -184,4 +184,41 @@ def test_search_agent_base_class_needs_an_algorithm():
 
 
 def test_dfs_agent_is_slower_than_astar_but_still_wins():
-    assert wins(DfsAgent, fire_index=0) > 0
+    assert wins(DfsAgent, fire="Đứng yên") > 0
+
+
+def test_changing_an_option_restarts_and_says_why():
+    session = Session(load_map(MAP01), 1)
+    session.step()
+    session.next_fire()
+    assert session.state.turn == 0
+    assert "Đã đổi phe lửa" in session.reason and "chạy lại" in session.reason
+
+
+def test_seed_button_never_crashes_on_an_unlisted_seed():
+    session = Session(load_map(MAP01), 7)
+    seeds = set()
+    for _ in range(12):
+        session.next_seed()
+        seeds.add(session.seed)
+    assert seeds == {1, 2, 3, 4, 5}
+
+
+def test_risky_steps_counts_steps_not_turns():
+    """Đứng yên phun nước cạnh lửa không phải một bước liều mới."""
+    s = parse_map("##### #SWV# #.F.# #####")
+    session = Session(s, 1)
+    session.state = result(s, Action.MOVE_RIGHT)
+    session.risky_steps = 1
+    before = session.risky_steps
+    session.agent = type("Đứng", (), {"name": "x", "idea": "", "act": lambda self, st: (Action.WAIT, "")})()
+    session.step()
+    assert session.risky_steps == before
+
+
+def test_speed_button_does_not_restart_the_game():
+    session = Session(load_map(MAP01), 1)
+    session.step()
+    turn = session.state.turn
+    session.next_speed()
+    assert session.state.turn == turn

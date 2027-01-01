@@ -8,12 +8,14 @@ Mũi tên "A → B" nghĩa là A gọi hoặc đọc B. Chiều ngược lại b
 flowchart TB
     U(["Người xem"])
     subgraph V["View (pygame)"]
-        APP["app.py: vẽ bản đồ, nút bấm, lời giải thích"]
+        APP["app.py: cửa sổ, chuột, bàn phím"]
+        PA["painter.py: vẽ bản đồ và bảng"]
     end
     subgraph C["Controller"]
         SES["session.py: vận hành ván"]
         AG["agents.py: phe lính chọn hành động"]
         SR["search.py: BFS, DFS, UCS, Greedy, A*"]
+        LS["local_search.py: HC, Beam, SA"]
         FI["fire.py: phe lửa lan"]
         RU["rules.py: luật và điểm"]
         MP["maps.py: đọc bản đồ"]
@@ -25,9 +27,13 @@ flowchart TB
     F[("data/map01.txt")]
 
     U -- "chuột, phím" --> APP
+    APP --> PA
     APP --> SES
-    APP --> RU
-    APP --> ST
+    PA --> SES
+    PA --> RU
+    PA --> ST
+    SES --> LS
+    LS --> FI
     SES --> AG
     SES --> FI
     SES --> RU
